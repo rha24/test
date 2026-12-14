@@ -23,6 +23,7 @@
 | D-15 | **커밋 · 태그 · push는 사람이 한다.** 에이전트는 `!` 명령을 안내만 한다. 커밋 메시지는 한국어, `Co-Authored-By` 없음 | `CLAUDE.md` · 설정의 deny 규칙 | 모든 커밋 |
 | D-16 | 이관 확인 보고는 `notes/report.md` 한 파일에만 쓴다. 받아들일지는 사람이 정한다 | — | `f2d1a0e` |
 | D-17 | ☰ 메뉴 동작은 사람이 브라우저에서 직접 확인했다 | 서버 테스트로 지킬 수 없음 | `notes/report.md` 7절(실행은 사람) |
+| D-18 | `.claude/settings.json`에 쓰기 차단 규칙을 더한다: 기대값 · 원본 `.venv` · `bakerydemodb`를 명령(리다이렉트 · `Set-Content` · `cp` · `rm` · `pip` 등)으로 바꾸는 길을 deny, DB를 바꾸는 `manage.py` 명령은 ask | `harness/CONTRACT.md` H-1 · H-3 · H-4 | `.claude/settings.json`(deny 50 · ask 22) |
 
 ## 아직 정하지 않은 것
 
@@ -30,7 +31,6 @@
 |---|---|
 | 검색 6건 차이를 「새 동작」으로 최종 수용할지(`notes/report.md` 판단 1) | D-08에서 기대값은 갱신했으나, 유저 영향 관점에서 다시 정하겠다는 보고가 열려 있음 |
 | API `search=bread`(6 → 5건) 변화를 외부 소비처에 알릴지 | 미정 |
-| `.claude/settings.json` 쓰기 차단 규칙(기대값 · `.venv` · `bakerydemodb`, `harness/CONTRACT.md` H-1~H-4) | 미정 |
 | `sync-map` 스킬을 만들지 | 미정 |
 | 저장소 밖 DB 백업 3개를 언제까지 둘지 | 미정 |
 | `git push`(원격 `origin/main`보다 앞선 커밋이 있음) | 에이전트는 하지 않는다. 사람이 직접 |
