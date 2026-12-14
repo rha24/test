@@ -642,7 +642,8 @@
    "status": "active",
    "code": [
     "bakerydemo/base/templatetags/navigation_tags.py",
-    "bakerydemo/templates/tags/breadcrumbs.html"
+    "bakerydemo/templates/tags/breadcrumbs.html",
+    "bakerydemo/static/wagtailfontawesome/*"
    ],
    "planned_module": "tests/test_nav.py"
   },
@@ -717,7 +718,8 @@
     "bakerydemo/templates/includes/footer.html",
     "bakerydemo/templates/base/include/footer_text.html",
     "bakerydemo/base/templatetags/navigation_tags.py",
-    "bakerydemo/base/models.py"
+    "bakerydemo/base/models.py",
+    "bakerydemo/static/wagtailfontawesome/*"
    ],
    "planned_module": "tests/test_page.py"
   },

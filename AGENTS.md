@@ -90,7 +90,9 @@
 |---|---|---|
 | `notes/request.md` | 요청 원문 | 사람이 쓴다. 고치지 않는다 |
 | `notes/keep.md` | 지킬 기능 체크리스트(ID · 사람 말 문장 · 정답 데이터셋) | 1단계 |
-| `notes/FEATURE_MAP.md` | 기능 ID ↔ 테스트 ID ↔ 코드 파일 매핑 | 기능 · 테스트 · 코드가 바뀔 때마다 동기화 |
+| `notes/feature_map.json` | 기능 ↔ 코드 ↔ 테스트 매핑의 **원본**(기계가 읽는다) | 기능 · 테스트 · 코드가 바뀔 때마다 같은 변경 묶음에서 고친다 |
+| `notes/FEATURE_MAP.md` | 위 원본에서 `render`가 만든 사람용 표 | **직접 고치지 않는다** |
+| `MAPPING_DESIGN.md` | 매핑의 구조 · 선별 · 누락 보고 · 유지 절차 설계 | 매핑 규칙이 바뀌면 같이 고친다 |
 | `notes/report.md` | 단계별 결과 · 최종 검증 | 단계 끝 |
 | `notes/backup/` | 기준점 DB 복사본 | 3단계 |
 
@@ -155,7 +157,7 @@ bakerydemo/                 # 저장소 루트 (작업 폴더)
 - 기능 ID: `F-{DOMAIN}-{NNN}` · 테스트 ID: `T-{DOMAIN}-{NNN}-{TYPE}-{NNN}`. 대문자 영문 + 고정 3자리 숫자(001부터).
 - 테스트 ID의 앞 `NNN`은 검증 대상 기능 번호, 뒤 `NNN`은 그 기능 · TYPE 안의 일련번호다.
 - ID는 저장소 안에서 고유하다. 리팩터링 · 파일 이동 · 함수명 변경에도 유지하고, **삭제한 ID는 다시 쓰지 않는다.**
-- 한 테스트가 여러 기능을 검증하면 `notes/FEATURE_MAP.md`에 다대다로 기록한다.
+- 한 테스트가 여러 기능을 검증하면 `tests/cases/catalog.py`의 `Case.features`에 모두 적고(다대다), `featuremap.py sync`가 `notes/feature_map.json`에 옮긴다.
 
 ### 승인된 용어 사전
 
@@ -194,10 +196,12 @@ ID 중복 · 형식 위반 · 누락(테스트에 기능 ID 없음, 기능에 �
 2. **Given–When–Then**: 테스트 본문을 `# Given`(입력 데이터) → `# When`(동작 실행) → `# Then`(결과) 주석으로 나눈다. 화면 글자 · 응답 JSON · 저장된 수처럼 **밖에서 보이는 결과**만 검증한다. 쿼리 모양 · 함수 이름 · 내부 값은 검증하지 않는다.
 3. **공통화**: 데이터 생성 · 환경 설정 · 결과 검증은 `tests/support/`에 한 번만 구현하고 재사용한다. 같은 일을 하는 도우미를 새로 만들지 않는다.
 4. **파라미터화**: 같은 기능의 케이스는 `subTest`(또는 parameterized)의 행으로 늘린다. 입력과 기대 결과 한 줄 추가로 확장하고, 테스트 함수는 늘리지 않는다.
-5. **선별 실행**: 기능 · 코드 · 테스트 의존성을 `notes/FEATURE_MAP.md`로 관리한다.
-   - 바뀐 파일을 매핑에서 찾아 그 기능의 테스트만 먼저 `manage.py test <라벨>`로 돌린다.
-   - 매핑에 없거나 「공용」(settings · 공용 템플릿 · base 모델 등 모든 화면이 쓰는 파일)이면 전부 돌린다.
-   - 단계 끝과 최종 통합에서는 늘 전체 회귀 테스트를 돌린다.
+5. **매핑과 선별 실행**: 기능 · 코드 · 테스트의 다대다 연결을 `notes/feature_map.json`(원본)으로 관리한다. 구조 · 규칙의 상세는 `MAPPING_DESIGN.md`를 따른다.
+   - **코드를 고치는 모든 작업(스킬 · 단계 포함)은 고치기 전후에 `tests\featuremap.py impact`를 돌린다.** git diff로 바뀐 파일 → 직접 · 간접으로 닿는 기능 → 그 기능의 테스트 라벨을 골라 `manage.py test <라벨>`로 먼저 돌린다.
+   - **영향 범위를 확정할 수 없으면 전체 테스트를 돌린다**: 매핑에도 규칙에도 없는 파일(G-01 · G-08) · 테스트 없는 기능(G-03) · 「공용」 파일(settings · urls · 공용 템플릿 · base 모델 · 마이그레이션 · `requirements` · `tests/support/`).
+   - **단계 끝 · 판을 올린 직후 · 최종 병합 전에는 늘 전체 회귀 테스트를 돌린다.** 선별 실행은 이것을 대신하지 않는다.
+   - **누락은 발견하는 즉시 사람에게 보고한다**(`featuremap.py check`의 `G-` 코드). 추측으로 채우지 않는다.
+   - **확장 · 유지**: 기능 · 테스트 · 코드 파일을 더하거나 바꾸면 같은 변경 묶음에서 `feature_map.json`을 고치고 `sync` → `render` → `check`를 돌린다. 기능을 더하면 `FEATURE_CHECKLIST.md`와 `MAPPING_DESIGN.md`도 함께 확장한다. 새 도메인은 위 용어 사전도 확장한다(사람 승인).
 
 ### 테스트 명령
 
@@ -207,6 +211,9 @@ ID 중복 · 형식 위반 · 누락(테스트에 기능 ID 없음, 기능에 �
 | 전체 테스트 | `.\.venv\Scripts\python.exe manage.py test` |
 | 일부만 | `.\.venv\Scripts\python.exe manage.py test <라벨>` |
 | ID 검증 | `.\.venv\Scripts\python.exe tests\check_ids.py` |
+| 매핑 점검(누락 보고) | `.\.venv312\Scripts\python.exe tests\featuremap.py check` |
+| 영향 · 선별(git diff) | `.\.venv312\Scripts\python.exe tests\featuremap.py impact [--base <기준>]` |
+| 매핑 갱신 | `.\.venv312\Scripts\python.exe tests\featuremap.py sync` 다음 `render` |
 
 - 테스트는 별도 테스트 DB를 쓴다. `bakerydemodb`는 테스트가 바꾸지 않는다.
 - 테스트 데이터는 fixtures(`bakerydemo.json`, `load_initial_data`)나 정답 데이터셋으로 만든다.
@@ -261,9 +268,10 @@ def test_blog_tag_filter(self):
 | 2 | `feature-tests` | 체크리스트로 「6. 테스트 표준화」에 맞는 테스트 작성 |
 | 4 | `upgrade-fix` | 목표 판에서 실패한 테스트의 원인을 찾아 앱 코드만 고침 |
 | 5 | `final-verify` | 완료 조건 넷을 명령 출력으로 확인해 보고 |
-| 공통 | `sync-map` | 바뀐 기능 · 테스트 · 코드로 `notes/FEATURE_MAP.md` 동기화, ID 검증 실행 |
+| 공통 | `sync-map` | 바뀐 기능 · 테스트 · 코드로 `notes/feature_map.json` 동기화(`featuremap.py sync` → `render` → `check`), 누락 보고. 도구는 이미 있고 스킬은 사람이 확정한 뒤 만든다 |
 
 ## 8. 변경 이력
 
 - 2026-12-14 초안 작성: 모듈 실습 `CLAUDE.md`를 기반으로 하고, 현황은 스크린샷 3장(1부 현재 상황)과 `notes/request.md`에서 가져왔다.
 - 2026-12-14 「7. 스킬 구축 표준」 추가: 모듈 실습 `CLAUDE.md`의 「스킬 규칙」을 이 프로젝트에 맞게 옮겼다.
+- 2026-12-14 매핑 규칙 반영: 기능 ↔ 코드 ↔ 테스트 매핑(`notes/feature_map.json` · `tests/featuremap.py`), git diff 선별, 영향 불명 시 전체 실행, 병합 전 전체 회귀, 누락 보고, 확장 시 `MAPPING_DESIGN.md` 동시 확장을 「6. 테스트 표준화」 5번과 md 작성 체계에 적었다.

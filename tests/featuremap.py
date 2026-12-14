@@ -276,10 +276,10 @@ def print_impact(idx, res, rows, as_json):
             print(f"  {p} — {why}")
     if mode == "선별":
         print("실행 명령:")
-        print("  .\\.venv\\Scripts\\python.exe manage.py test " + " ".join(sorted(res["labels"])))
+        print("  .\\.venv312\\Scripts\\python.exe manage.py test " + " ".join(sorted(res["labels"])))
     elif mode == "전체":
         print("실행 명령:")
-        print("  .\\.venv\\Scripts\\python.exe manage.py test")
+        print("  .\\.venv312\\Scripts\\python.exe manage.py test")
     print("병합 전에는 늘 전체 회귀 테스트를 돌린다.")
     for code, what in sorted(set(res["gaps"])):
         print(f"[누락] {code} {GAP_TITLES[code]}: {what}")
