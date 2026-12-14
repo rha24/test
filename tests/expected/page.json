@@ -1,0 +1,1372 @@
+{
+ "T-PAGE-001-FUNC-001|/": {
+  "links": [
+   [
+    "The Wagtail Bakery",
+    "/",
+    false
+   ],
+   [
+    "",
+    "#",
+    false
+   ],
+   [
+    "Breads",
+    "/breads/",
+    false
+   ],
+   [
+    "Locations",
+    "/locations/",
+    false
+   ],
+   [
+    "Blog",
+    "/blog/",
+    false
+   ],
+   [
+    "Gallery",
+    "/gallery/",
+    false
+   ],
+   [
+    "Contact Us",
+    "/contact-us/",
+    false
+   ],
+   [
+    "About",
+    "/about/",
+    false
+   ],
+   [
+    "Learn more about Wagtail",
+    "/about/",
+    false
+   ],
+   [
+    "",
+    "/breads/anadama-bread/",
+    false
+   ],
+   [
+    "Anadama",
+    "/breads/anadama-bread/",
+    false
+   ],
+   [
+    "",
+    "/breads/anpan/",
+    false
+   ],
+   [
+    "Anpan",
+    "/breads/anpan/",
+    false
+   ],
+   [
+    "",
+    "/breads/appam-hoppers/",
+    false
+   ],
+   [
+    "Appam",
+    "/breads/appam-hoppers/",
+    false
+   ],
+   [
+    "",
+    "/breads/arepa/",
+    false
+   ],
+   [
+    "Arepa",
+    "/breads/arepa/",
+    false
+   ],
+   [
+    "staple food",
+    "https://en.wikipedia.org/wiki/Staple_food",
+    false
+   ],
+   [
+    "dough",
+    "https://en.wikipedia.org/wiki/Dough",
+    false
+   ],
+   [
+    "flour",
+    "https://en.wikipedia.org/wiki/Flour",
+    false
+   ],
+   [
+    "water",
+    "https://en.wikipedia.org/wiki/Water",
+    false
+   ],
+   [
+    "baking",
+    "https://en.wikipedia.org/wiki/Baking",
+    false
+   ],
+   [
+    "agriculture",
+    "https://en.wikipedia.org/wiki/Agriculture#History",
+    false
+   ],
+   [
+    "leavened",
+    "https://en.wikipedia.org/wiki/Leaven",
+    false
+   ],
+   [
+    "sourdough",
+    "https://en.wikipedia.org/wiki/Sourdough",
+    false
+   ],
+   [
+    "",
+    "/locations/new-york/",
+    false
+   ],
+   [
+    "Hof",
+    "/locations/new-york/",
+    false
+   ],
+   [
+    "",
+    "/locations/reykjavik/",
+    false
+   ],
+   [
+    "Reykjavik",
+    "/locations/reykjavik/",
+    false
+   ],
+   [
+    "",
+    "/locations/london/",
+    false
+   ],
+   [
+    "Vik",
+    "/locations/london/",
+    false
+   ],
+   [
+    "Tracking Wild Yeast",
+    "/blog/wild-yeast/",
+    false
+   ],
+   [
+    "Bread and Circuses",
+    "/blog/bread-circuses/",
+    false
+   ],
+   [
+    "The Great Icelandic Baking Show",
+    "/blog/icelandic-baking/",
+    false
+   ],
+   [
+    "The Joy of (Baking) Soda",
+    "/blog/joy-baking-soda/",
+    false
+   ],
+   [
+    "The Greatest Thing Since Sliced Bread",
+    "/blog/sliced-bread/",
+    false
+   ],
+   [
+    "Desserts with Benefits",
+    "/blog/desserts-benefits/",
+    false
+   ],
+   [
+    "",
+    "https://github.com/wagtail/wagtail",
+    false
+   ],
+   [
+    "",
+    "https://twitter.com/wagtailcms",
+    false
+   ],
+   [
+    "",
+    "https://wagtail.org/",
+    false
+   ]
+  ],
+  "meta": "",
+  "status": 200,
+  "text": [
+   "The Wagtail Bakery",
+   "Toggle navigation",
+   "Breads",
+   "Locations",
+   "Blog",
+   "Gallery",
+   "Contact Us",
+   "About",
+   "Welcome to the Wagtail Bakery!",
+   "A sample site designed to demonstrate the capabilities of the Wagtail Content Management System.",
+   "Learn more about Wagtail",
+   "Our most excellent bread",
+   "There's a lot that we can say about our bread but frankly we think you need to taste it to believe it. Crafted from lines of Python, Django and the old staples of HTML, CSS and JS we think you'll love what we're baking. With our demonstrations across our fair Island you're never far from a treat. Come visit us whenever you're nearby.",
+   "Breads",
+   "Anadama",
+   "Anpan",
+   "Appam",
+   "Arepa",
+   "Bread is a staple food prepared from a dough of flour and water, usually by baking. Throughout recorded history it has been popular around the world and is one of the oldest artificial foods, having been of importance since the dawn of agriculture.",
+   "Proportions of types of flour and other ingredients vary widely, as do modes of preparation. As a result, types, shapes, sizes, and textures of breads differ around the world. Bread may be leavened by processes such as reliance on naturally occurring sourdough microbes, chemicals, industrially produced yeast, or high-pressure aeration. Some bread is cooked before it can leaven, including for traditional or religious reasons. Non-cereal ingredients such as fruits, nuts and fats may be included. Commercial bread commonly contains additives to improve flavor, texture, color, shelf life, and ease of manufacturing.",
+   "Locations",
+   "Hof",
+   "Pie gingerbread cake caramels chocolate cake tiramisu wafer. Gummi bears chupa chups chocolate. Topping chupa …",
+   "Reykjavik",
+   "Ice cream pie tiramisu carrot cake pie macaroon brownie wafer. Cupcake cookie cotton candy jelly-o …",
+   "Vik",
+   "Chocolate bar tiramisu toffee. Topping pie powder candy canes jujubes liquorice. Apple pie muffin marshmallow …",
+   "Blog",
+   "Tracking Wild Yeast",
+   "Bread and Circuses",
+   "The Great Icelandic Baking Show",
+   "The Joy of (Baking) Soda",
+   "The Greatest Thing Since Sliced Bread",
+   "Desserts with Benefits",
+   "Copyright The Wagtail Bakery, 2019. All rights reserved.",
+   "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+  ],
+  "title": "Wagtail demo bakery Home"
+ },
+ "T-PAGE-004-FUNC-001|/about/": {
+  "links": [
+   [
+    "The Wagtail Bakery",
+    "/",
+    false
+   ],
+   [
+    "",
+    "#",
+    false
+   ],
+   [
+    "Breads",
+    "/breads/",
+    false
+   ],
+   [
+    "Locations",
+    "/locations/",
+    false
+   ],
+   [
+    "Blog",
+    "/blog/",
+    false
+   ],
+   [
+    "Gallery",
+    "/gallery/",
+    false
+   ],
+   [
+    "Contact Us",
+    "/contact-us/",
+    false
+   ],
+   [
+    "About",
+    "/about/",
+    true
+   ],
+   [
+    "Home",
+    "/",
+    false
+   ],
+   [
+    "StreamFields",
+    "https://torchbox.com/blog/rich-text-fields-and-faster-horses/",
+    false
+   ],
+   [
+    "tutorial",
+    "https://docs.wagtail.org/en/stable/getting_started/index.html",
+    false
+   ],
+   [
+    "",
+    "https://github.com/wagtail/wagtail",
+    false
+   ],
+   [
+    "",
+    "https://twitter.com/wagtailcms",
+    false
+   ],
+   [
+    "",
+    "https://wagtail.org/",
+    false
+   ]
+  ],
+  "meta": "",
+  "status": 200,
+  "text": [
+   "The Wagtail Bakery",
+   "Toggle navigation",
+   "Breads",
+   "Locations",
+   "Blog",
+   "Gallery",
+   "Contact Us",
+   "About",
+   "Home",
+   "About",
+   "About",
+   "Welcome to the Wagtail Demo Site!",
+   "If you've gotten this far, congratulations - you're running an instance of a killer content management system written for and on top of Django, the framework for perfectionists with deadlines.",
+   "What does Wagtail get you that Django alone does not?",
+   "Focus on content creators/managers, rather than developers (but developer-friendly!)",
+   "\"Page-centric\" content modeling",
+   "Beautiful, modern, intuitive user interface optimized for content people",
+   "Super-powerful hierarchical content management (\"content trees\")",
+   "User- and group-based permissions system attached to content hierarchies",
+   "Flexible image resizing with a ton of image display helpers",
+   "Innovative \"StreamFields\" as an alternative to traditional \"anything goes\" rich text fields",
+   "Intuitive choosers for embedded Pages, Images, Documents and other content",
+   "Native integration with ElasticSearch to help you build powerful search features",
+   "Template tags to help create image renditions, smart links, and to navigate content trees",
+   "If you're new to Wagtail, there are two primary paths to learning:",
+   "The source code that powers this demo site",
+   "The official tutorial",
+   "Copyright The Wagtail Bakery, 2019. All rights reserved.",
+   "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+  ],
+  "title": "Wagtail demo bakery About"
+ },
+ "T-PAGE-005-FUNC-001|/gallery/": {
+  "images": [
+   [
+    "",
+    "/media/images/breads1.2e16d0ba.fill-285x200-c100.jpg"
+   ],
+   [
+    "",
+    "/media/images/breads2.2e16d0ba.fill-285x200-c100.jpg"
+   ],
+   [
+    "",
+    "/media/images/breads3.2e16d0ba.fill-285x200-c100.jpg"
+   ],
+   [
+    "",
+    "/media/images/breads4.2e16d0ba.fill-285x200-c100.jpg"
+   ],
+   [
+    "",
+    "/media/images/bread5.2e16d0ba.fill-285x200-c100.jpg"
+   ],
+   [
+    "",
+    "/media/images/bread6.2e16d0ba.fill-285x200-c100.jpg"
+   ],
+   [
+    "",
+    "/media/images/yeast.2e16d0ba.fill-285x200-c100.jpg"
+   ],
+   [
+    "",
+    "/media/images/Bedouins_making_bread.2e16d0ba.fill-285x200-c100.jpg"
+   ],
+   [
+    "",
+    "/media/images/Olandshvedebrod_6082070226.2e16d0ba.fill-285x200-c100.jpg"
+   ],
+   [
+    "",
+    "/media/images/soda_bread.2e16d0ba.fill-285x200-c100.jpg"
+   ],
+   [
+    "",
+    "/media/images/sliced.2e16d0ba.fill-285x200-c100.jpg"
+   ]
+  ],
+  "links": [
+   [
+    "The Wagtail Bakery",
+    "/",
+    false
+   ],
+   [
+    "",
+    "#",
+    false
+   ],
+   [
+    "Breads",
+    "/breads/",
+    false
+   ],
+   [
+    "Locations",
+    "/locations/",
+    false
+   ],
+   [
+    "Blog",
+    "/blog/",
+    false
+   ],
+   [
+    "Gallery",
+    "/gallery/",
+    true
+   ],
+   [
+    "Contact Us",
+    "/contact-us/",
+    false
+   ],
+   [
+    "About",
+    "/about/",
+    false
+   ],
+   [
+    "Home",
+    "/",
+    false
+   ],
+   [
+    "",
+    "https://github.com/wagtail/wagtail",
+    false
+   ],
+   [
+    "",
+    "https://twitter.com/wagtailcms",
+    false
+   ],
+   [
+    "",
+    "https://wagtail.org/",
+    false
+   ]
+  ],
+  "meta": "",
+  "status": 200,
+  "text": [
+   "The Wagtail Bakery",
+   "Toggle navigation",
+   "Breads",
+   "Locations",
+   "Blog",
+   "Gallery",
+   "Contact Us",
+   "About",
+   "Home",
+   "Gallery",
+   "Gallery",
+   "Some of our best-baked images, from around the world.",
+   "Breads 1",
+   "Breads 2",
+   "Breads 3",
+   "Breads 4",
+   "Breads 5",
+   "Breads 6",
+   "Yeast",
+   "Bedouins",
+   "Ølandshvedebrød",
+   "Soda Bread",
+   "Sandwich Bread",
+   "Copyright The Wagtail Bakery, 2019. All rights reserved.",
+   "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+  ],
+  "title": "Wagtail demo bakery Gallery"
+ },
+ "T-PAGE-006-FUNC-001|/": {
+  "links": [
+   [
+    "The Wagtail Bakery",
+    "/",
+    false
+   ],
+   [
+    "",
+    "#",
+    false
+   ],
+   [
+    "Breads",
+    "/breads/",
+    false
+   ],
+   [
+    "Locations",
+    "/locations/",
+    false
+   ],
+   [
+    "Blog",
+    "/blog/",
+    false
+   ],
+   [
+    "Gallery",
+    "/gallery/",
+    false
+   ],
+   [
+    "Contact Us",
+    "/contact-us/",
+    false
+   ],
+   [
+    "About",
+    "/about/",
+    false
+   ],
+   [
+    "Learn more about Wagtail",
+    "/about/",
+    false
+   ],
+   [
+    "",
+    "/breads/anadama-bread/",
+    false
+   ],
+   [
+    "Anadama",
+    "/breads/anadama-bread/",
+    false
+   ],
+   [
+    "",
+    "/breads/anpan/",
+    false
+   ],
+   [
+    "Anpan",
+    "/breads/anpan/",
+    false
+   ],
+   [
+    "",
+    "/breads/appam-hoppers/",
+    false
+   ],
+   [
+    "Appam",
+    "/breads/appam-hoppers/",
+    false
+   ],
+   [
+    "",
+    "/breads/arepa/",
+    false
+   ],
+   [
+    "Arepa",
+    "/breads/arepa/",
+    false
+   ],
+   [
+    "staple food",
+    "https://en.wikipedia.org/wiki/Staple_food",
+    false
+   ],
+   [
+    "dough",
+    "https://en.wikipedia.org/wiki/Dough",
+    false
+   ],
+   [
+    "flour",
+    "https://en.wikipedia.org/wiki/Flour",
+    false
+   ],
+   [
+    "water",
+    "https://en.wikipedia.org/wiki/Water",
+    false
+   ],
+   [
+    "baking",
+    "https://en.wikipedia.org/wiki/Baking",
+    false
+   ],
+   [
+    "agriculture",
+    "https://en.wikipedia.org/wiki/Agriculture#History",
+    false
+   ],
+   [
+    "leavened",
+    "https://en.wikipedia.org/wiki/Leaven",
+    false
+   ],
+   [
+    "sourdough",
+    "https://en.wikipedia.org/wiki/Sourdough",
+    false
+   ],
+   [
+    "",
+    "/locations/new-york/",
+    false
+   ],
+   [
+    "Hof",
+    "/locations/new-york/",
+    false
+   ],
+   [
+    "",
+    "/locations/reykjavik/",
+    false
+   ],
+   [
+    "Reykjavik",
+    "/locations/reykjavik/",
+    false
+   ],
+   [
+    "",
+    "/locations/london/",
+    false
+   ],
+   [
+    "Vik",
+    "/locations/london/",
+    false
+   ],
+   [
+    "Tracking Wild Yeast",
+    "/blog/wild-yeast/",
+    false
+   ],
+   [
+    "Bread and Circuses",
+    "/blog/bread-circuses/",
+    false
+   ],
+   [
+    "The Great Icelandic Baking Show",
+    "/blog/icelandic-baking/",
+    false
+   ],
+   [
+    "The Joy of (Baking) Soda",
+    "/blog/joy-baking-soda/",
+    false
+   ],
+   [
+    "The Greatest Thing Since Sliced Bread",
+    "/blog/sliced-bread/",
+    false
+   ],
+   [
+    "Desserts with Benefits",
+    "/blog/desserts-benefits/",
+    false
+   ],
+   [
+    "",
+    "https://github.com/wagtail/wagtail",
+    false
+   ],
+   [
+    "",
+    "https://twitter.com/wagtailcms",
+    false
+   ],
+   [
+    "",
+    "https://wagtail.org/",
+    false
+   ]
+  ],
+  "meta": "",
+  "status": 200,
+  "text": [
+   "The Wagtail Bakery",
+   "Toggle navigation",
+   "Breads",
+   "Locations",
+   "Blog",
+   "Gallery",
+   "Contact Us",
+   "About",
+   "Welcome to the Wagtail Bakery!",
+   "A sample site designed to demonstrate the capabilities of the Wagtail Content Management System.",
+   "Learn more about Wagtail",
+   "Our most excellent bread",
+   "There's a lot that we can say about our bread but frankly we think you need to taste it to believe it. Crafted from lines of Python, Django and the old staples of HTML, CSS and JS we think you'll love what we're baking. With our demonstrations across our fair Island you're never far from a treat. Come visit us whenever you're nearby.",
+   "Breads",
+   "Anadama",
+   "Anpan",
+   "Appam",
+   "Arepa",
+   "Bread is a staple food prepared from a dough of flour and water, usually by baking. Throughout recorded history it has been popular around the world and is one of the oldest artificial foods, having been of importance since the dawn of agriculture.",
+   "Proportions of types of flour and other ingredients vary widely, as do modes of preparation. As a result, types, shapes, sizes, and textures of breads differ around the world. Bread may be leavened by processes such as reliance on naturally occurring sourdough microbes, chemicals, industrially produced yeast, or high-pressure aeration. Some bread is cooked before it can leaven, including for traditional or religious reasons. Non-cereal ingredients such as fruits, nuts and fats may be included. Commercial bread commonly contains additives to improve flavor, texture, color, shelf life, and ease of manufacturing.",
+   "Locations",
+   "Hof",
+   "Pie gingerbread cake caramels chocolate cake tiramisu wafer. Gummi bears chupa chups chocolate. Topping chupa …",
+   "Reykjavik",
+   "Ice cream pie tiramisu carrot cake pie macaroon brownie wafer. Cupcake cookie cotton candy jelly-o …",
+   "Vik",
+   "Chocolate bar tiramisu toffee. Topping pie powder candy canes jujubes liquorice. Apple pie muffin marshmallow …",
+   "Blog",
+   "Tracking Wild Yeast",
+   "Bread and Circuses",
+   "The Great Icelandic Baking Show",
+   "The Joy of (Baking) Soda",
+   "The Greatest Thing Since Sliced Bread",
+   "Desserts with Benefits",
+   "Copyright The Wagtail Bakery, 2019. All rights reserved.",
+   "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+  ],
+  "title": "Wagtail demo bakery Home"
+ },
+ "T-PAGE-006-FUNC-001|/about/": {
+  "links": [
+   [
+    "The Wagtail Bakery",
+    "/",
+    false
+   ],
+   [
+    "",
+    "#",
+    false
+   ],
+   [
+    "Breads",
+    "/breads/",
+    false
+   ],
+   [
+    "Locations",
+    "/locations/",
+    false
+   ],
+   [
+    "Blog",
+    "/blog/",
+    false
+   ],
+   [
+    "Gallery",
+    "/gallery/",
+    false
+   ],
+   [
+    "Contact Us",
+    "/contact-us/",
+    false
+   ],
+   [
+    "About",
+    "/about/",
+    true
+   ],
+   [
+    "Home",
+    "/",
+    false
+   ],
+   [
+    "StreamFields",
+    "https://torchbox.com/blog/rich-text-fields-and-faster-horses/",
+    false
+   ],
+   [
+    "tutorial",
+    "https://docs.wagtail.org/en/stable/getting_started/index.html",
+    false
+   ],
+   [
+    "",
+    "https://github.com/wagtail/wagtail",
+    false
+   ],
+   [
+    "",
+    "https://twitter.com/wagtailcms",
+    false
+   ],
+   [
+    "",
+    "https://wagtail.org/",
+    false
+   ]
+  ],
+  "meta": "",
+  "status": 200,
+  "text": [
+   "The Wagtail Bakery",
+   "Toggle navigation",
+   "Breads",
+   "Locations",
+   "Blog",
+   "Gallery",
+   "Contact Us",
+   "About",
+   "Home",
+   "About",
+   "About",
+   "Welcome to the Wagtail Demo Site!",
+   "If you've gotten this far, congratulations - you're running an instance of a killer content management system written for and on top of Django, the framework for perfectionists with deadlines.",
+   "What does Wagtail get you that Django alone does not?",
+   "Focus on content creators/managers, rather than developers (but developer-friendly!)",
+   "\"Page-centric\" content modeling",
+   "Beautiful, modern, intuitive user interface optimized for content people",
+   "Super-powerful hierarchical content management (\"content trees\")",
+   "User- and group-based permissions system attached to content hierarchies",
+   "Flexible image resizing with a ton of image display helpers",
+   "Innovative \"StreamFields\" as an alternative to traditional \"anything goes\" rich text fields",
+   "Intuitive choosers for embedded Pages, Images, Documents and other content",
+   "Native integration with ElasticSearch to help you build powerful search features",
+   "Template tags to help create image renditions, smart links, and to navigate content trees",
+   "If you're new to Wagtail, there are two primary paths to learning:",
+   "The source code that powers this demo site",
+   "The official tutorial",
+   "Copyright The Wagtail Bakery, 2019. All rights reserved.",
+   "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+  ],
+  "title": "Wagtail demo bakery About"
+ },
+ "T-PAGE-006-FUNC-001|/breads/bagel/": {
+  "links": [
+   [
+    "The Wagtail Bakery",
+    "/",
+    false
+   ],
+   [
+    "",
+    "#",
+    false
+   ],
+   [
+    "Breads",
+    "/breads/",
+    true
+   ],
+   [
+    "Locations",
+    "/locations/",
+    false
+   ],
+   [
+    "Blog",
+    "/blog/",
+    false
+   ],
+   [
+    "Gallery",
+    "/gallery/",
+    false
+   ],
+   [
+    "Contact Us",
+    "/contact-us/",
+    false
+   ],
+   [
+    "About",
+    "/about/",
+    false
+   ],
+   [
+    "Home",
+    "/",
+    false
+   ],
+   [
+    "Breads",
+    "/breads/",
+    false
+   ],
+   [
+    "",
+    "https://github.com/wagtail/wagtail",
+    false
+   ],
+   [
+    "",
+    "https://twitter.com/wagtailcms",
+    false
+   ],
+   [
+    "",
+    "https://wagtail.org/",
+    false
+   ]
+  ],
+  "meta": "",
+  "status": 200,
+  "text": [
+   "The Wagtail Bakery",
+   "Toggle navigation",
+   "Breads",
+   "Locations",
+   "Blog",
+   "Gallery",
+   "Contact Us",
+   "About",
+   "Home",
+   "Breads",
+   "Bagel",
+   "Bagel",
+   "Though the origins of bagels are somewhat obscure, it is known that they were widely consumed in eastern European Jewish communities from the 17th century.",
+   "Origin",
+   "Polish/Ashkenazi Jewish",
+   "Type",
+   "Yeast bread",
+   "Copyright The Wagtail Bakery, 2019. All rights reserved.",
+   "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+  ],
+  "title": "Wagtail demo bakery Bagel"
+ },
+ "T-PAGE-007-FUNC-001|/sitemap.xml": {
+  "lines": [
+   "<?xml version=\"1.0\" encoding=\"UTF-8\"?>",
+   "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\" xmlns:xhtml=\"http://www.w3.org/1999/xhtml\">",
+   "<url><loc>http://127.0.0.1:8000/</loc><lastmod>2019-03-29</lastmod></url><url><loc>http://127.0.0.1:8000/breads/</loc><lastmod>2019-03-22</lastmod></url><url><loc>http://127.0.0.1:8000/breads/anadama-bread/</loc><lastmod>2019-02-25</lastmod></url><url><loc>http://127.0.0.1:8000/breads/anpan/</loc><lastmod>2019-02-23</lastmod></url><url><loc>http://127.0.0.1:8000/breads/appam-hoppers/</loc><lastmod>2019-02-23</lastmod></url><url><loc>http://127.0.0.1:8000/breads/arepa/</loc><lastmod>2019-02-23</lastmod></url><url><loc>http://127.0.0.1:8000/breads/bagel/</loc><lastmod>2019-02-23</lastmod></url><url><loc>http://127.0.0.1:8000/breads/baguette-french-stick-french-bread/</loc><lastmod>2019-02-23</lastmod></url><url><loc>http://127.0.0.1:8000/breads/bammy/</loc><lastmod>2019-02-23</lastmod></url><url><loc>http://127.0.0.1:8000/breads/bazin/</loc><lastmod>2019-02-23</lastmod></url><url><loc>http://127.0.0.1:8000/breads/bhakri/</loc><lastmod>2019-02-23</lastmod></url><url><loc>http://127.0.0.1:8000/breads/black-bread/</loc><lastmod>2019-02-23</lastmod></url><url><loc>http://127.0.0.1:8000/breads/bolani/</loc><lastmod>2019-02-23</lastmod></url><url><loc>http://127.0.0.1:8000/locations/</loc><lastmod>2019-03-06</lastmod></url><url><loc>http://127.0.0.1:8000/locations/new-york/</loc><lastmod>2019-03-29</lastmod></url><url><loc>http://127.0.0.1:8000/locations/reykjavik/</loc><lastmod>2019-03-29</lastmod></url><url><loc>http://127.0.0.1:8000/locations/london/</loc><lastmod>2019-03-29</lastmod></url><url><loc>http://127.0.0.1:8000/locations/wellington/</loc><lastmod>2019-03-29</lastmod></url><url><loc>http://127.0.0.1:8000/locations/hofn/</loc><lastmod>2019-03-29</lastmod></url><url><loc>http://127.0.0.1:8000/locations/akranes/</loc><lastmod>2019-03-29</lastmod></url><url><loc>http://127.0.0.1:8000/blog/</loc><lastmod>2019-04-23</lastmod></url><url><loc>http://127.0.0.1:8000/blog/wild-yeast/</loc><lastmod>2019-04-01</lastmod></url><url><loc>http://127.0.0.1:8000/blog/bread-circuses/</loc><lastmod>2019-03-29</lastmod></url><url><loc>http://127.0.0.1:8000/blog/icelandic-baking/</loc><lastmod>2019-03-29</lastmod></url><url><loc>http://127.0.0.1:8000/blog/joy-baking-soda/</loc><lastmod>2019-03-29</lastmod></url><url><loc>http://127.0.0.1:8000/blog/sliced-bread/</loc><lastmod>2019-04-01</lastmod></url><url><loc>http://127.0.0.1:8000/blog/desserts-benefits/</loc><lastmod>2019-04-23</lastmod></url><url><loc>http://127.0.0.1:8000/gallery/</loc><lastmod>2019-02-22</lastmod></url><url><loc>http://127.0.0.1:8000/contact-us/</loc><lastmod>2019-02-15</lastmod></url><url><loc>http://127.0.0.1:8000/about/</loc><lastmod>2019-03-17</lastmod></url>",
+   "</urlset>"
+  ],
+  "status": 200
+ },
+ "T-PAGE-008-FUNC-001|/breads/no-such-bread/": {
+  "links": [
+   [
+    "The Wagtail Bakery",
+    "/",
+    false
+   ],
+   [
+    "",
+    "#",
+    false
+   ],
+   [
+    "Breads",
+    "/breads/",
+    false
+   ],
+   [
+    "Locations",
+    "/locations/",
+    false
+   ],
+   [
+    "Blog",
+    "/blog/",
+    false
+   ],
+   [
+    "Gallery",
+    "/gallery/",
+    false
+   ],
+   [
+    "Contact Us",
+    "/contact-us/",
+    false
+   ],
+   [
+    "About",
+    "/about/",
+    false
+   ],
+   [
+    "",
+    "https://github.com/wagtail/wagtail",
+    false
+   ],
+   [
+    "",
+    "https://twitter.com/wagtailcms",
+    false
+   ],
+   [
+    "",
+    "https://wagtail.org/",
+    false
+   ]
+  ],
+  "meta": "",
+  "status": 404,
+  "text": [
+   "The Wagtail Bakery",
+   "Toggle navigation",
+   "Breads",
+   "Locations",
+   "Blog",
+   "Gallery",
+   "Contact Us",
+   "About",
+   "Page not found",
+   "Sorry, this page could not be found.",
+   "Copyright The Wagtail Bakery, 2019. All rights reserved.",
+   "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+  ],
+  "title": "Wagtail demo bakery"
+ },
+ "T-PAGE-008-FUNC-001|/no-such-page/": {
+  "links": [
+   [
+    "The Wagtail Bakery",
+    "/",
+    false
+   ],
+   [
+    "",
+    "#",
+    false
+   ],
+   [
+    "Breads",
+    "/breads/",
+    false
+   ],
+   [
+    "Locations",
+    "/locations/",
+    false
+   ],
+   [
+    "Blog",
+    "/blog/",
+    false
+   ],
+   [
+    "Gallery",
+    "/gallery/",
+    false
+   ],
+   [
+    "Contact Us",
+    "/contact-us/",
+    false
+   ],
+   [
+    "About",
+    "/about/",
+    false
+   ],
+   [
+    "",
+    "https://github.com/wagtail/wagtail",
+    false
+   ],
+   [
+    "",
+    "https://twitter.com/wagtailcms",
+    false
+   ],
+   [
+    "",
+    "https://wagtail.org/",
+    false
+   ]
+  ],
+  "meta": "",
+  "status": 404,
+  "text": [
+   "The Wagtail Bakery",
+   "Toggle navigation",
+   "Breads",
+   "Locations",
+   "Blog",
+   "Gallery",
+   "Contact Us",
+   "About",
+   "Page not found",
+   "Sorry, this page could not be found.",
+   "Copyright The Wagtail Bakery, 2019. All rights reserved.",
+   "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+  ],
+  "title": "Wagtail demo bakery"
+ },
+ "T-PAGE-010-FUNC-001|/": {
+  "images": [
+   [
+    "Misc Breads",
+    "/media/images/Breads_1.2e16d0ba.fill-200x200-c100.jpg"
+   ],
+   [
+    "Anadama_bread",
+    "/media/images/Anadama_bread_1.2e16d0ba.fill-180x140-c100.jpg"
+   ],
+   [
+    "Bunanpankatori",
+    "/media/images/Bean-jam-bunanpankatori-cityj.2e16d0ba.fill-180x140-c100.jpg"
+   ],
+   [
+    "Appam",
+    "/media/images/Appam_served_with_Coconut_Mil.2e16d0ba.fill-180x140-c100.jpg"
+   ],
+   [
+    "Arepa",
+    "/media/images/Arepa_asada.2e16d0ba.fill-180x140-c100.jpg"
+   ],
+   [
+    "Glacier descending near Hof",
+    "/media/images/hof-cornell-university-filter.df5c97ba.fill-430x210-c100.jpg"
+   ],
+   [
+    "Image by Sverrir Thorolfsson",
+    "/media/images/reykjavik-sverrir-thorolfsson.2e16d0ba.fill-430x210-c100.jpg"
+   ],
+   [
+    "Old buildings above Vik",
+    "/media/images/vik.2e16d0ba.fill-430x210-c100.jpg"
+   ],
+   [
+    "Yeast",
+    "/media/images/yeast.2e16d0ba.fill-430x254-c100.jpg"
+   ],
+   [
+    "Bedouins",
+    "/media/images/Bedouins_making_bread.2e16d0ba.fill-430x254-c100.jpg"
+   ],
+   [
+    "Ølandshvedebrød",
+    "/media/images/Olandshvedebrod_6082070226.2e16d0ba.fill-430x254-c100.jpg"
+   ],
+   [
+    "Baking Soda",
+    "/media/images/bakingsoda.2e16d0ba.fill-430x254-c100.jpg"
+   ],
+   [
+    "Sandwich Bread",
+    "/media/images/sliced.2e16d0ba.fill-430x254-c100.jpg"
+   ],
+   [
+    "Boston Cream Pie",
+    "/media/images/bostoncream.2e16d0ba.fill-430x254-c100.jpg"
+   ]
+  ],
+  "status": 200
+ },
+ "T-PAGE-010-FUNC-001|/blog/": {
+  "images": [
+   [
+    "Ølandshvedebrød",
+    "/media/images/Olandshvedebrod_6082070226.2e16d0ba.fill-850x450-c50.jpg"
+   ],
+   [
+    "Boston Cream Pie",
+    "/media/images/bostoncream.2e16d0ba.fill-850x450-c50.jpg"
+   ],
+   [
+    "Bedouins",
+    "/media/images/Bedouins_making_bread.2e16d0ba.fill-850x450-c50.jpg"
+   ],
+   [
+    "Baking Soda",
+    "/media/images/bakingsoda.2e16d0ba.fill-850x450-c50.jpg"
+   ],
+   [
+    "Sandwich Bread",
+    "/media/images/sliced.2e16d0ba.fill-850x450-c50.jpg"
+   ],
+   [
+    "Yeast",
+    "/media/images/yeast.2e16d0ba.fill-850x450-c50.jpg"
+   ]
+  ],
+  "status": 200
+ },
+ "T-PAGE-010-FUNC-001|/blog/wild-yeast/": {
+  "images": [
+   [
+    "Roberta Johnson",
+    "/media/images/roberta_johnson.2e16d0ba.fill-50x50-c100.jpg"
+   ],
+   [
+    "Rye Bread",
+    "/media/images/Sourdough_rye_with_walnuts.2e16d0ba.fill-600x600.jpg"
+   ]
+  ],
+  "status": 200
+ },
+ "T-PAGE-010-FUNC-001|/breads/": {
+  "images": [
+   [
+    "Afghan Bolani",
+    "/media/images/Bolani_Afghan_bread_01.2e16d0ba.fill-180x180-c100.jpg"
+   ],
+   [
+    "Rye Bread",
+    "/media/images/Sourdough_rye_with_walnuts.2e16d0ba.fill-180x180-c100.jpg"
+   ],
+   [
+    "Bhakri",
+    "/media/images/Bhakri_1.2e16d0ba.fill-180x180-c100.jpg"
+   ],
+   [
+    "Bazin",
+    "/media/images/Bazin.2e16d0ba.fill-180x180-c100.jpg"
+   ],
+   [
+    "Bammies",
+    "/media/images/Bammies.2e16d0ba.fill-180x180-c100.jpg"
+   ],
+   [
+    "Baguette",
+    "/media/images/Baguette_de_pain_WikiCheese_L.2e16d0ba.fill-180x180-c100.jpg"
+   ],
+   [
+    "Bagel",
+    "/media/images/Bagel.2e16d0ba.fill-180x180-c100.jpg"
+   ],
+   [
+    "Arepa",
+    "/media/images/Arepa_asada.2e16d0ba.fill-180x180-c100.jpg"
+   ],
+   [
+    "Appam",
+    "/media/images/Appam_served_with_Coconut_Mil.2e16d0ba.fill-180x180-c100.jpg"
+   ],
+   [
+    "Bunanpankatori",
+    "/media/images/Bean-jam-bunanpankatori-cityj.2e16d0ba.fill-180x180-c100.jpg"
+   ],
+   [
+    "Anadama_bread",
+    "/media/images/Anadama_bread_1.2e16d0ba.fill-180x180-c100.jpg"
+   ]
+  ],
+  "status": 200
+ },
+ "T-PAGE-010-FUNC-001|/breads/bagel/": {
+  "images": [
+   [
+    "Bagel",
+    "/media/images/Bagel.width-500.jpg"
+   ],
+   [
+    "Bagel",
+    "/media/images/Bagel.width-500.jpg"
+   ]
+  ],
+  "status": 200
+ },
+ "T-PAGE-010-FUNC-001|/gallery/": {
+  "images": [
+   [
+    "",
+    "/media/images/breads1.2e16d0ba.fill-285x200-c100.jpg"
+   ],
+   [
+    "",
+    "/media/images/breads2.2e16d0ba.fill-285x200-c100.jpg"
+   ],
+   [
+    "",
+    "/media/images/breads3.2e16d0ba.fill-285x200-c100.jpg"
+   ],
+   [
+    "",
+    "/media/images/breads4.2e16d0ba.fill-285x200-c100.jpg"
+   ],
+   [
+    "",
+    "/media/images/bread5.2e16d0ba.fill-285x200-c100.jpg"
+   ],
+   [
+    "",
+    "/media/images/bread6.2e16d0ba.fill-285x200-c100.jpg"
+   ],
+   [
+    "",
+    "/media/images/yeast.2e16d0ba.fill-285x200-c100.jpg"
+   ],
+   [
+    "",
+    "/media/images/Bedouins_making_bread.2e16d0ba.fill-285x200-c100.jpg"
+   ],
+   [
+    "",
+    "/media/images/Olandshvedebrod_6082070226.2e16d0ba.fill-285x200-c100.jpg"
+   ],
+   [
+    "",
+    "/media/images/soda_bread.2e16d0ba.fill-285x200-c100.jpg"
+   ],
+   [
+    "",
+    "/media/images/sliced.2e16d0ba.fill-285x200-c100.jpg"
+   ]
+  ],
+  "status": 200
+ },
+ "T-PAGE-010-FUNC-001|/locations/": {
+  "images": [
+   [
+    "Akranes",
+    "/media/images/Akranes.4487efaa.fill-660x270-c75.jpg"
+   ],
+   [
+    "Glacier descending near Hof",
+    "/media/images/hof-cornell-university-filter.df5c97ba.fill-660x270-c75.jpg"
+   ],
+   [
+    "Höfn from above",
+    "/media/images/Hofn.2e16d0ba.fill-660x270-c75.jpg"
+   ],
+   [
+    "Image by Sverrir Thorolfsson",
+    "/media/images/reykjavik-sverrir-thorolfsson.2e16d0ba.fill-660x270-c75.jpg"
+   ],
+   [
+    "Image by Ævar Guðmundsson",
+    "/media/images/aevar-gudmundsson-selfoss.2e16d0ba.fill-660x270-c75.jpg"
+   ],
+   [
+    "Old buildings above Vik",
+    "/media/images/vik.2e16d0ba.fill-660x270-c75.jpg"
+   ]
+  ],
+  "status": 200
+ },
+ "T-PAGE-010-FUNC-001|/locations/reykjavik/": {
+  "images": [],
+  "status": 200
+ },
+ "T-PAGE-012-STATE-001|action:draft_hidden": {
+  "after": {
+   "api_detail_status": 404,
+   "api_total": 29,
+   "blog_index_links": [
+    "yeast"
+   ],
+   "detail_status": 404,
+   "search_links": []
+  },
+  "before": {
+   "api_detail_status": 200,
+   "api_total": 30,
+   "blog_index_links": [
+    "yeast",
+    "Tracking Wild Yeast Yeasts, with their single-celled growth habit, can be contrasted with molds, which grow hyphae. Fungal … Jan. 12, 2019 by Roberta Johnson"
+   ],
+   "detail_status": 200,
+   "search_links": [
+    "Tracking Wild Yeast"
+   ]
+  }
+ }
+}

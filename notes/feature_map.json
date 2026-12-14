@@ -1,0 +1,1266 @@
+{
+ "updated": "2026-12-14",
+ "domains": {
+  "NAV": "메뉴 · 화면 이동",
+  "PAGE": "사이트 공통 화면",
+  "BLOG": "블로그",
+  "BREAD": "빵",
+  "LOC": "매장",
+  "SEARCH": "검색",
+  "CONTACT": "문의",
+  "API": "외부 연동 API",
+  "DATA": "데이터"
+ },
+ "rules": {
+  "all_threshold": 0.5,
+  "ordered": [
+   {
+    "glob": "notes/feature_map.json",
+    "action": "ignore",
+    "reason": "매핑 원본. 바뀌면 `featuremap.py check`로 확인한다"
+   },
+   {
+    "glob": "notes/*",
+    "action": "ignore",
+    "reason": "메모 · 보고서 (실행 코드 아님)"
+   },
+   {
+    "glob": ".claude/*",
+    "action": "ignore",
+    "reason": "스킬 · 권한 설정"
+   },
+   {
+    "glob": "*.md",
+    "action": "ignore",
+    "reason": "문서"
+   },
+   {
+    "glob": "LICENSE",
+    "action": "ignore",
+    "reason": "문서"
+   },
+   {
+    "glob": "tests/featuremap.py",
+    "action": "ignore",
+    "reason": "매핑 도구. `featuremap.py check`로 확인한다"
+   },
+   {
+    "glob": "tests/check_ids.py",
+    "action": "ignore",
+    "reason": "하네스. 자체 점검으로 확인한다"
+   },
+   {
+    "glob": "tests/check_standard.py",
+    "action": "ignore",
+    "reason": "하네스. 자체 점검으로 확인한다"
+   },
+   {
+    "glob": "tests/cases/*",
+    "action": "all",
+    "reason": "사례(입력 · 기대 키)가 바뀌면 모든 테스트가 영향받는다"
+   },
+   {
+    "glob": "tests/capture.py",
+    "action": "ignore",
+    "reason": "원본에서 기대값을 뽑는 도구(일반 테스트에서 돌지 않음)"
+   },
+   {
+    "glob": "tests/expected/*",
+    "action": "all",
+    "reason": "기대값 파일이 바뀌면 안 된다. 바뀌면 전체 실행하고 사람에게 알린다"
+   },
+   {
+    "glob": "tests/support/*",
+    "action": "all",
+    "reason": "테스트 공통 부품(Fixture · Factory · 검증기)이 바뀌면 모든 테스트가 영향받는다"
+   },
+   {
+    "glob": "tests/__init__.py",
+    "action": "all",
+    "reason": "테스트 묶음 진입점"
+   },
+   {
+    "glob": "bakerydemo/settings/*",
+    "action": "all",
+    "reason": "설정은 모든 화면에 영향"
+   },
+   {
+    "glob": "bakerydemo/urls.py",
+    "action": "all",
+    "reason": "주소 설정은 모든 화면에 영향"
+   },
+   {
+    "glob": "bakerydemo/wsgi.py",
+    "action": "all",
+    "reason": "서버 진입점"
+   },
+   {
+    "glob": "manage.py",
+    "action": "all",
+    "reason": "실행 진입점"
+   },
+   {
+    "glob": "requirements.txt",
+    "action": "all",
+    "reason": "의존성 판이 바뀌면 전체 영향"
+   },
+   {
+    "glob": "requirements/*",
+    "action": "all",
+    "reason": "의존성 판이 바뀌면 전체 영향"
+   },
+   {
+    "glob": "runtime.txt",
+    "action": "all",
+    "reason": "Python 판"
+   },
+   {
+    "glob": "setup.cfg",
+    "action": "all",
+    "reason": "도구 설정"
+   },
+   {
+    "glob": "bakerydemo/*/migrations/*",
+    "action": "all",
+    "reason": "DB 구조는 모든 기능이 기댄다"
+   },
+   {
+    "glob": "bakerydemo/base/fixtures/*",
+    "action": "all",
+    "reason": "초기 데이터(S1)가 모든 읽기 테스트의 기준"
+   },
+   {
+    "glob": "bakerydemo/base/management/*",
+    "action": "all",
+    "reason": "초기 데이터 적재 명령(S1)"
+   },
+   {
+    "glob": "bakerydemo/media/.gitignore",
+    "action": "ignore",
+    "reason": "미디어 폴더 무시 설정"
+   },
+   {
+    "glob": "bakerydemo/static/css/*",
+    "action": "ignore",
+    "reason": "서버 응답 테스트가 보지 못하는 정적 자원(화면 비교는 사람 · 브라우저). 단 main.css · bootstrap.min.css는 NAV-005가 직접 코드로 가진다"
+   },
+   {
+    "glob": "bakerydemo/static/fonts/*",
+    "action": "ignore",
+    "reason": "글꼴 파일(서버 응답 테스트가 보지 못함)"
+   },
+   {
+    "glob": "bakerydemo/static/img/*",
+    "action": "ignore",
+    "reason": "아이콘 · 파비콘(서버 응답 테스트가 보지 못함)"
+   },
+   {
+    "glob": "bakerydemo/wagtail_hooks.py",
+    "action": "all",
+    "reason": "편집 화면 설정. 어느 기능에도 묶이지 않으므로 안전하게 전체"
+   },
+   {
+    "glob": "bakerydemo/base/wagtail_hooks.py",
+    "action": "all",
+    "reason": "편집 화면 설정(범위 밖)이지만 앱 로딩에 관여하므로 안전하게 전체"
+   },
+   {
+    "glob": "bakerydemo/__init__.py",
+    "action": "all",
+    "reason": "패키지 초기화"
+   },
+   {
+    "glob": "bakerydemo/*/__init__.py",
+    "action": "all",
+    "reason": "패키지 초기화"
+   },
+   {
+    "glob": "bakerydemo/base/templatetags/__init__.py",
+    "action": "all",
+    "reason": "패키지 초기화"
+   },
+   {
+    "glob": "bakerydemo/templates/search/search_box.html",
+    "action": "ignore",
+    "reason": "어디에서도 쓰이지 않는 템플릿(검색에서 `grep`으로 확인). 쓰기 시작하면 기능에 묶는다"
+   },
+   {
+    "glob": "bakerydemo/templates/tags/sidebar_menu.html",
+    "action": "ignore",
+    "reason": "어디에서도 쓰이지 않는 템플릿"
+   },
+   {
+    "glob": "bakerydemo/templates/tags/table_of_contents_menu.html",
+    "action": "ignore",
+    "reason": "어디에서도 쓰이지 않는 템플릿"
+   },
+   {
+    "glob": "Dockerfile",
+    "action": "ignore",
+    "reason": "배포 환경 파일(테스트는 개발 설정으로 돈다). 이관 때 Python 판은 사람이 따로 확인"
+   },
+   {
+    "glob": "Procfile",
+    "action": "ignore",
+    "reason": "배포 환경 파일"
+   },
+   {
+    "glob": "docker-compose.yml",
+    "action": "ignore",
+    "reason": "배포 환경 파일"
+   },
+   {
+    "glob": "docker-entrypoint.sh",
+    "action": "ignore",
+    "reason": "배포 환경 파일"
+   },
+   {
+    "glob": "Vagrantfile",
+    "action": "ignore",
+    "reason": "개발 환경 파일"
+   },
+   {
+    "glob": "vagrant/*",
+    "action": "ignore",
+    "reason": "개발 환경 파일"
+   },
+   {
+    "glob": "app.json",
+    "action": "ignore",
+    "reason": "배포 환경 파일"
+   },
+   {
+    "glob": "stellar.yaml",
+    "action": "ignore",
+    "reason": "개발 도구 설정"
+   },
+   {
+    "glob": ".travis.yml",
+    "action": "ignore",
+    "reason": "CI 설정(이 작업에서는 쓰지 않음)"
+   },
+   {
+    "glob": ".gitpod.yml",
+    "action": "ignore",
+    "reason": "개발 환경 파일"
+   },
+   {
+    "glob": ".gitpod.dockerfile",
+    "action": "ignore",
+    "reason": "개발 환경 파일"
+   },
+   {
+    "glob": ".dockerignore",
+    "action": "ignore",
+    "reason": "배포 환경 파일"
+   },
+   {
+    "glob": ".gitattributes",
+    "action": "ignore",
+    "reason": "git 설정"
+   },
+   {
+    "glob": ".gitignore",
+    "action": "ignore",
+    "reason": "git 설정"
+   }
+  ]
+ },
+ "retired_ids": {
+  "features": [],
+  "tests": []
+ },
+ "features": {
+  "F-API-001": {
+   "name": "페이지 목록",
+   "domain": "API",
+   "star": true,
+   "status": "active",
+   "code": [
+    "bakerydemo/api.py"
+   ],
+   "planned_module": "tests/test_api.py"
+  },
+  "F-API-002": {
+   "name": "목록 질의 (필터 · 정렬 · 쪽수 · 검색)",
+   "domain": "API",
+   "star": true,
+   "status": "active",
+   "code": [
+    "bakerydemo/api.py"
+   ],
+   "planned_module": "tests/test_api.py"
+  },
+  "F-API-003": {
+   "name": "페이지 상세",
+   "domain": "API",
+   "star": true,
+   "status": "active",
+   "code": [
+    "bakerydemo/api.py"
+   ],
+   "planned_module": "tests/test_api.py"
+  },
+  "F-API-004": {
+   "name": "오류 응답",
+   "domain": "API",
+   "star": true,
+   "status": "active",
+   "code": [
+    "bakerydemo/api.py",
+    "bakerydemo/base/models.py",
+    "bakerydemo/blog/models.py",
+    "bakerydemo/breads/models.py",
+    "bakerydemo/locations/models.py"
+   ],
+   "planned_module": "tests/test_api.py"
+  },
+  "F-API-005": {
+   "name": "이미지 API",
+   "domain": "API",
+   "star": true,
+   "status": "active",
+   "code": [
+    "bakerydemo/api.py"
+   ],
+   "planned_module": "tests/test_api.py"
+  },
+  "F-API-006": {
+   "name": "문서 API",
+   "domain": "API",
+   "star": false,
+   "status": "active",
+   "code": [
+    "bakerydemo/api.py"
+   ],
+   "planned_module": "tests/test_api.py"
+  },
+  "F-BLOG-001": {
+   "name": "글 목록",
+   "domain": "BLOG",
+   "star": false,
+   "status": "active",
+   "code": [
+    "bakerydemo/blog/models.py",
+    "bakerydemo/templates/blog/blog_index_page.html",
+    "bakerydemo/templates/base/include/header-index.html"
+   ],
+   "planned_module": "tests/test_blog.py"
+  },
+  "F-BLOG-002": {
+   "name": "태그 모음",
+   "domain": "BLOG",
+   "star": false,
+   "status": "active",
+   "code": [
+    "bakerydemo/blog/models.py",
+    "bakerydemo/templates/blog/blog_index_page.html"
+   ],
+   "planned_module": "tests/test_blog.py"
+  },
+  "F-BLOG-003": {
+   "name": "태그별 글",
+   "domain": "BLOG",
+   "star": false,
+   "status": "active",
+   "code": [
+    "bakerydemo/blog/models.py",
+    "bakerydemo/templates/blog/blog_index_page.html"
+   ],
+   "planned_module": "tests/test_blog.py"
+  },
+  "F-BLOG-004": {
+   "name": "없는 태그 · 잘못된 태그 주소",
+   "domain": "BLOG",
+   "star": false,
+   "status": "active",
+   "code": [
+    "bakerydemo/blog/models.py",
+    "bakerydemo/templates/includes/messages.html"
+   ],
+   "planned_module": "tests/test_blog.py"
+  },
+  "F-BLOG-005": {
+   "name": "글 상세",
+   "domain": "BLOG",
+   "star": false,
+   "status": "active",
+   "code": [
+    "bakerydemo/blog/models.py",
+    "bakerydemo/templates/blog/blog_page.html",
+    "bakerydemo/templates/base/include/header-hero.html"
+   ],
+   "planned_module": "tests/test_blog.py"
+  },
+  "F-BREAD-001": {
+   "name": "빵 목록",
+   "domain": "BREAD",
+   "star": false,
+   "status": "active",
+   "code": [
+    "bakerydemo/breads/models.py",
+    "bakerydemo/templates/breads/breads_index_page.html"
+   ],
+   "planned_module": "tests/test_bread.py"
+  },
+  "F-BREAD-002": {
+   "name": "목록 페이지 나눔",
+   "domain": "BREAD",
+   "star": false,
+   "status": "active",
+   "code": [
+    "bakerydemo/breads/models.py",
+    "bakerydemo/templates/breads/breads_index_page.html",
+    "bakerydemo/templates/includes/pagination.html"
+   ],
+   "planned_module": "tests/test_bread.py"
+  },
+  "F-BREAD-003": {
+   "name": "빵 상세",
+   "domain": "BREAD",
+   "star": false,
+   "status": "active",
+   "code": [
+    "bakerydemo/breads/models.py",
+    "bakerydemo/templates/breads/bread_page.html"
+   ],
+   "planned_module": "tests/test_bread.py"
+  },
+  "F-CONTACT-001": {
+   "name": "문의 화면",
+   "domain": "CONTACT",
+   "star": false,
+   "status": "active",
+   "code": [
+    "bakerydemo/base/models.py",
+    "bakerydemo/templates/base/form_page.html",
+    "bakerydemo/templates/base/include/header-hero.html"
+   ],
+   "planned_module": "tests/test_contact.py"
+  },
+  "F-CONTACT-002": {
+   "name": "문의 보내기 · 감사 화면",
+   "domain": "CONTACT",
+   "star": false,
+   "status": "active",
+   "code": [
+    "bakerydemo/base/models.py",
+    "bakerydemo/templates/base/form_page.html",
+    "bakerydemo/templates/base/form_page_landing.html"
+   ],
+   "planned_module": "tests/test_contact.py"
+  },
+  "F-CONTACT-003": {
+   "name": "잘못된 제출",
+   "domain": "CONTACT",
+   "star": false,
+   "status": "active",
+   "code": [
+    "bakerydemo/base/models.py",
+    "bakerydemo/templates/base/form_page.html"
+   ],
+   "planned_module": "tests/test_contact.py"
+  },
+  "F-DATA-001": {
+   "name": "페이지 수",
+   "domain": "DATA",
+   "star": true,
+   "status": "active",
+   "code": [
+    "bakerydemo/base/fixtures/bakerydemo.json",
+    "bakerydemo/base/management/commands/load_initial_data.py"
+   ],
+   "planned_module": "tests/test_data.py"
+  },
+  "F-DATA-002": {
+   "name": "이미지 수",
+   "domain": "DATA",
+   "star": true,
+   "status": "active",
+   "code": [
+    "bakerydemo/base/fixtures/bakerydemo.json",
+    "bakerydemo/base/fixtures/media/*",
+    "bakerydemo/base/management/commands/load_initial_data.py"
+   ],
+   "planned_module": "tests/test_data.py"
+  },
+  "F-DATA-003": {
+   "name": "참조 데이터",
+   "domain": "DATA",
+   "star": true,
+   "status": "active",
+   "code": [
+    "bakerydemo/base/fixtures/bakerydemo.json",
+    "bakerydemo/base/management/commands/load_initial_data.py"
+   ],
+   "planned_module": "tests/test_data.py"
+  },
+  "F-DATA-004": {
+   "name": "페이지 내용 일치",
+   "domain": "DATA",
+   "star": true,
+   "status": "active",
+   "code": [
+    "bakerydemo/base/fixtures/bakerydemo.json",
+    "bakerydemo/base/management/commands/load_initial_data.py",
+    "bakerydemo/base/models.py",
+    "bakerydemo/blog/models.py",
+    "bakerydemo/breads/models.py",
+    "bakerydemo/locations/models.py"
+   ],
+   "planned_module": "tests/test_data.py"
+  },
+  "F-DATA-005": {
+   "name": "마이그레이션 후 데이터 보존",
+   "domain": "DATA",
+   "star": true,
+   "status": "active",
+   "code": [
+    "bakerydemo/*/migrations/*.py",
+    "bakerydemo/base/fixtures/bakerydemo.json"
+   ],
+   "planned_module": "tests/test_data.py"
+  },
+  "F-LOC-001": {
+   "name": "매장 목록",
+   "domain": "LOC",
+   "star": false,
+   "status": "active",
+   "code": [
+    "bakerydemo/locations/models.py",
+    "bakerydemo/templates/locations/locations_index_page.html"
+   ],
+   "planned_module": "tests/test_loc.py"
+  },
+  "F-LOC-002": {
+   "name": "매장 상세",
+   "domain": "LOC",
+   "star": false,
+   "status": "active",
+   "code": [
+    "bakerydemo/locations/models.py",
+    "bakerydemo/templates/locations/location_page.html"
+   ],
+   "planned_module": "tests/test_loc.py"
+  },
+  "F-LOC-003": {
+   "name": "영업시간 표",
+   "domain": "LOC",
+   "star": false,
+   "status": "active",
+   "code": [
+    "bakerydemo/locations/models.py",
+    "bakerydemo/locations/choices.py",
+    "bakerydemo/templates/locations/location_page.html"
+   ],
+   "planned_module": "tests/test_loc.py"
+  },
+  "F-LOC-004": {
+   "name": "영업 상태 문구",
+   "domain": "LOC",
+   "star": true,
+   "status": "active",
+   "code": [
+    "bakerydemo/locations/models.py",
+    "bakerydemo/locations/choices.py",
+    "bakerydemo/templates/locations/location_page.html"
+   ],
+   "planned_module": "tests/test_loc.py"
+  },
+  "F-NAV-001": {
+   "name": "로고로 홈 이동",
+   "domain": "NAV",
+   "star": false,
+   "status": "active",
+   "code": [
+    "bakerydemo/templates/includes/header.html"
+   ],
+   "planned_module": "tests/test_nav.py"
+  },
+  "F-NAV-002": {
+   "name": "상단 메뉴 구성 · 이동",
+   "domain": "NAV",
+   "star": false,
+   "status": "active",
+   "code": [
+    "bakerydemo/templates/includes/header.html",
+    "bakerydemo/templates/tags/top_menu.html",
+    "bakerydemo/templates/tags/top_menu_children.html",
+    "bakerydemo/base/templatetags/navigation_tags.py"
+   ],
+   "planned_module": "tests/test_nav.py"
+  },
+  "F-NAV-003": {
+   "name": "현재 위치 메뉴 강조",
+   "domain": "NAV",
+   "star": false,
+   "status": "active",
+   "code": [
+    "bakerydemo/templates/includes/header.html",
+    "bakerydemo/templates/tags/top_menu.html",
+    "bakerydemo/templates/tags/top_menu_children.html",
+    "bakerydemo/base/templatetags/navigation_tags.py"
+   ],
+   "planned_module": "tests/test_nav.py"
+  },
+  "F-NAV-004": {
+   "name": "☰ 단추 구조 (서버가 내보내는 마크업)",
+   "domain": "NAV",
+   "star": true,
+   "status": "active",
+   "code": [
+    "bakerydemo/templates/includes/header.html",
+    "bakerydemo/templates/base.html",
+    "bakerydemo/static/js/jquery-1.12.4.min.js",
+    "bakerydemo/static/js/bootstrap.min.js",
+    "bakerydemo/static/js/html5shiv.min.js",
+    "bakerydemo/static/js/respond.min.js"
+   ],
+   "planned_module": "tests/test_nav.py"
+  },
+  "F-NAV-005": {
+   "name": "☰ 단추 동작 (브라우저)",
+   "domain": "NAV",
+   "star": true,
+   "status": "active",
+   "code": [
+    "bakerydemo/templates/includes/header.html",
+    "bakerydemo/templates/base.html",
+    "bakerydemo/static/js/jquery-1.12.4.min.js",
+    "bakerydemo/static/js/bootstrap.min.js",
+    "bakerydemo/static/js/html5shiv.min.js",
+    "bakerydemo/static/js/respond.min.js",
+    "bakerydemo/static/css/main.css",
+    "bakerydemo/static/css/bootstrap.min.css"
+   ],
+   "planned_module": "tests/test_nav.py"
+  },
+  "F-NAV-006": {
+   "name": "브레드크럼(현재 위치 경로)",
+   "domain": "NAV",
+   "star": false,
+   "status": "active",
+   "code": [
+    "bakerydemo/base/templatetags/navigation_tags.py",
+    "bakerydemo/templates/tags/breadcrumbs.html"
+   ],
+   "planned_module": "tests/test_nav.py"
+  },
+  "F-PAGE-001": {
+   "name": "홈 히어로",
+   "domain": "PAGE",
+   "star": false,
+   "status": "active",
+   "code": [
+    "bakerydemo/base/models.py",
+    "bakerydemo/templates/base/home_page.html"
+   ],
+   "planned_module": "tests/test_page.py"
+  },
+  "F-PAGE-002": {
+   "name": "홈 소개(promo) 영역",
+   "domain": "PAGE",
+   "star": false,
+   "status": "active",
+   "code": [
+    "bakerydemo/base/models.py",
+    "bakerydemo/templates/base/home_page.html"
+   ],
+   "planned_module": "tests/test_page.py"
+  },
+  "F-PAGE-003": {
+   "name": "홈 추천 섹션 3개",
+   "domain": "PAGE",
+   "star": false,
+   "status": "active",
+   "code": [
+    "bakerydemo/base/models.py",
+    "bakerydemo/templates/base/home_page.html",
+    "bakerydemo/blog/models.py",
+    "bakerydemo/breads/models.py",
+    "bakerydemo/locations/models.py"
+   ],
+   "planned_module": "tests/test_page.py"
+  },
+  "F-PAGE-004": {
+   "name": "소개(About) 페이지",
+   "domain": "PAGE",
+   "star": false,
+   "status": "active",
+   "code": [
+    "bakerydemo/base/models.py",
+    "bakerydemo/templates/base/standard_page.html",
+    "bakerydemo/templates/base/include/header.html"
+   ],
+   "planned_module": "tests/test_page.py"
+  },
+  "F-PAGE-005": {
+   "name": "갤러리",
+   "domain": "PAGE",
+   "star": false,
+   "status": "active",
+   "code": [
+    "bakerydemo/base/models.py",
+    "bakerydemo/templates/base/gallery_page.html",
+    "bakerydemo/templates/base/include/header-hero.html",
+    "bakerydemo/base/templatetags/gallery_tags.py",
+    "bakerydemo/templates/tags/gallery.html"
+   ],
+   "planned_module": "tests/test_page.py"
+  },
+  "F-PAGE-006": {
+   "name": "푸터",
+   "domain": "PAGE",
+   "star": false,
+   "status": "active",
+   "code": [
+    "bakerydemo/templates/includes/footer.html",
+    "bakerydemo/templates/base/include/footer_text.html",
+    "bakerydemo/base/templatetags/navigation_tags.py",
+    "bakerydemo/base/models.py"
+   ],
+   "planned_module": "tests/test_page.py"
+  },
+  "F-PAGE-007": {
+   "name": "사이트맵",
+   "domain": "PAGE",
+   "star": true,
+   "status": "active",
+   "code": [
+    "bakerydemo/urls.py"
+   ],
+   "planned_module": "tests/test_page.py",
+   "follow": false
+  },
+  "F-PAGE-008": {
+   "name": "404 화면",
+   "domain": "PAGE",
+   "star": false,
+   "status": "active",
+   "code": [
+    "bakerydemo/templates/404.html",
+    "bakerydemo/templates/500.html"
+   ],
+   "planned_module": "tests/test_page.py"
+  },
+  "F-PAGE-009": {
+   "name": "본문 블록(StreamField) 표시",
+   "domain": "PAGE",
+   "star": false,
+   "status": "active",
+   "code": [
+    "bakerydemo/base/blocks.py",
+    "bakerydemo/templates/blocks/*.html",
+    "bakerydemo/base/models.py"
+   ],
+   "planned_module": "tests/test_page.py"
+  },
+  "F-PAGE-010": {
+   "name": "이미지 크기 변환",
+   "domain": "PAGE",
+   "star": true,
+   "status": "active",
+   "code": [
+    "bakerydemo/templates/base/gallery_page.html",
+    "bakerydemo/templates/base/home_page.html",
+    "bakerydemo/templates/base/include/header-hero.html",
+    "bakerydemo/templates/base/include/header.html",
+    "bakerydemo/templates/blocks/image_block.html",
+    "bakerydemo/templates/blog/blog_index_page.html",
+    "bakerydemo/templates/blog/blog_page.html",
+    "bakerydemo/templates/breads/breads_index_page.html",
+    "bakerydemo/templates/breads/bread_page.html",
+    "bakerydemo/templates/locations/locations_index_page.html",
+    "bakerydemo/templates/locations/location_page.html",
+    "bakerydemo/templates/tags/gallery.html"
+   ],
+   "planned_module": "tests/test_page.py"
+  },
+  "F-PAGE-011": {
+   "name": "페이지 제목 · 메타",
+   "domain": "PAGE",
+   "star": false,
+   "status": "active",
+   "code": [
+    "bakerydemo/templates/includes/head.html"
+   ],
+   "planned_module": "tests/test_page.py"
+  },
+  "F-PAGE-012": {
+   "name": "비공개 페이지 숨김 (연계 1)",
+   "domain": "PAGE",
+   "star": false,
+   "status": "active",
+   "code": [
+    "bakerydemo/blog/models.py",
+    "bakerydemo/breads/models.py",
+    "bakerydemo/locations/models.py",
+    "bakerydemo/base/templatetags/navigation_tags.py",
+    "bakerydemo/search/views.py",
+    "bakerydemo/api.py"
+   ],
+   "planned_module": "tests/test_page.py"
+  },
+  "F-SEARCH-001": {
+   "name": "검색 입력",
+   "domain": "SEARCH",
+   "star": false,
+   "status": "active",
+   "code": [
+    "bakerydemo/templates/includes/header.html",
+    "bakerydemo/search/views.py"
+   ],
+   "planned_module": "tests/test_search.py"
+  },
+  "F-SEARCH-002": {
+   "name": "결과 종류 · 표시",
+   "domain": "SEARCH",
+   "star": true,
+   "status": "active",
+   "code": [
+    "bakerydemo/search/views.py",
+    "bakerydemo/templates/search/search_results.html",
+    "bakerydemo/blog/models.py",
+    "bakerydemo/breads/models.py",
+    "bakerydemo/locations/models.py"
+   ],
+   "planned_module": "tests/test_search.py"
+  },
+  "F-SEARCH-003": {
+   "name": "일치 규칙",
+   "domain": "SEARCH",
+   "star": true,
+   "status": "active",
+   "code": [
+    "bakerydemo/search/views.py",
+    "bakerydemo/blog/models.py",
+    "bakerydemo/breads/models.py",
+    "bakerydemo/locations/models.py"
+   ],
+   "planned_module": "tests/test_search.py"
+  },
+  "F-SEARCH-004": {
+   "name": "결과 없음 · 빈 검색",
+   "domain": "SEARCH",
+   "star": false,
+   "status": "active",
+   "code": [
+    "bakerydemo/search/views.py",
+    "bakerydemo/templates/search/search_results.html"
+   ],
+   "planned_module": "tests/test_search.py"
+  },
+  "F-SEARCH-005": {
+   "name": "결과 페이지 나눔",
+   "domain": "SEARCH",
+   "star": false,
+   "status": "active",
+   "code": [
+    "bakerydemo/search/views.py",
+    "bakerydemo/templates/search/search_results.html"
+   ],
+   "planned_module": "tests/test_search.py"
+  },
+  "F-SEARCH-006": {
+   "name": "검색 기록",
+   "domain": "SEARCH",
+   "star": false,
+   "status": "active",
+   "code": [
+    "bakerydemo/search/views.py"
+   ],
+   "planned_module": "tests/test_search.py"
+  }
+ },
+ "tests": {
+  "T-NAV-001-FUNC-001": {
+   "features": [
+    "F-NAV-001"
+   ],
+   "file": "tests/test_nav.py",
+   "label": "tests.test_nav",
+   "kind": "NORMAL",
+   "status": "active"
+  },
+  "T-NAV-002-FUNC-001": {
+   "features": [
+    "F-NAV-002",
+    "F-NAV-003",
+    "F-NAV-006"
+   ],
+   "file": "tests/test_nav.py",
+   "label": "tests.test_nav",
+   "kind": "NORMAL",
+   "status": "active"
+  },
+  "T-NAV-004-FUNC-001": {
+   "features": [
+    "F-NAV-004"
+   ],
+   "file": "tests/test_nav.py",
+   "label": "tests.test_nav",
+   "kind": "NORMAL",
+   "status": "active"
+  },
+  "T-NAV-006-FUNC-001": {
+   "features": [
+    "F-NAV-006"
+   ],
+   "file": "tests/test_nav.py",
+   "label": "tests.test_nav",
+   "kind": "EDGE",
+   "status": "active"
+  },
+  "T-PAGE-001-FUNC-001": {
+   "features": [
+    "F-PAGE-001",
+    "F-PAGE-002",
+    "F-PAGE-003"
+   ],
+   "file": "tests/test_page.py",
+   "label": "tests.test_page",
+   "kind": "NORMAL",
+   "status": "active"
+  },
+  "T-PAGE-004-FUNC-001": {
+   "features": [
+    "F-PAGE-004",
+    "F-PAGE-009",
+    "F-PAGE-011"
+   ],
+   "file": "tests/test_page.py",
+   "label": "tests.test_page",
+   "kind": "NORMAL",
+   "status": "active"
+  },
+  "T-PAGE-005-FUNC-001": {
+   "features": [
+    "F-PAGE-005",
+    "F-PAGE-010"
+   ],
+   "file": "tests/test_page.py",
+   "label": "tests.test_page",
+   "kind": "NORMAL",
+   "status": "active"
+  },
+  "T-PAGE-006-FUNC-001": {
+   "features": [
+    "F-PAGE-006"
+   ],
+   "file": "tests/test_page.py",
+   "label": "tests.test_page",
+   "kind": "NORMAL",
+   "status": "active"
+  },
+  "T-PAGE-007-FUNC-001": {
+   "features": [
+    "F-PAGE-007"
+   ],
+   "file": "tests/test_page.py",
+   "label": "tests.test_page",
+   "kind": "NORMAL",
+   "status": "active"
+  },
+  "T-PAGE-008-FUNC-001": {
+   "features": [
+    "F-PAGE-008"
+   ],
+   "file": "tests/test_page.py",
+   "label": "tests.test_page",
+   "kind": "MISSING",
+   "status": "active"
+  },
+  "T-PAGE-010-FUNC-001": {
+   "features": [
+    "F-PAGE-010"
+   ],
+   "file": "tests/test_page.py",
+   "label": "tests.test_page",
+   "kind": "NORMAL",
+   "status": "active"
+  },
+  "T-PAGE-012-STATE-001": {
+   "features": [
+    "F-PAGE-012",
+    "F-SEARCH-002",
+    "F-API-001"
+   ],
+   "file": "tests/test_page.py",
+   "label": "tests.test_page",
+   "kind": "STATE",
+   "status": "active"
+  },
+  "T-BLOG-001-FUNC-001": {
+   "features": [
+    "F-BLOG-001",
+    "F-BLOG-002"
+   ],
+   "file": "tests/test_blog.py",
+   "label": "tests.test_blog",
+   "kind": "NORMAL",
+   "status": "active"
+  },
+  "T-BLOG-002-FUNC-001": {
+   "features": [
+    "F-BLOG-002"
+   ],
+   "file": "tests/test_blog.py",
+   "label": "tests.test_blog",
+   "kind": "NORMAL",
+   "status": "active"
+  },
+  "T-BLOG-003-FUNC-001": {
+   "features": [
+    "F-BLOG-003"
+   ],
+   "file": "tests/test_blog.py",
+   "label": "tests.test_blog",
+   "kind": "NORMAL",
+   "status": "active"
+  },
+  "T-BLOG-004-MISSING-001": {
+   "features": [
+    "F-BLOG-004"
+   ],
+   "file": "tests/test_blog.py",
+   "label": "tests.test_blog",
+   "kind": "MISSING",
+   "status": "active"
+  },
+  "T-BLOG-005-FUNC-001": {
+   "features": [
+    "F-BLOG-005",
+    "F-PAGE-009"
+   ],
+   "file": "tests/test_blog.py",
+   "label": "tests.test_blog",
+   "kind": "NORMAL",
+   "status": "active"
+  },
+  "T-BREAD-001-FUNC-001": {
+   "features": [
+    "F-BREAD-001"
+   ],
+   "file": "tests/test_bread.py",
+   "label": "tests.test_bread",
+   "kind": "NORMAL",
+   "status": "active"
+  },
+  "T-BREAD-002-EDGE-001": {
+   "features": [
+    "F-BREAD-002"
+   ],
+   "file": "tests/test_bread.py",
+   "label": "tests.test_bread",
+   "kind": "EDGE",
+   "status": "active"
+  },
+  "T-BREAD-003-FUNC-001": {
+   "features": [
+    "F-BREAD-003",
+    "F-DATA-003"
+   ],
+   "file": "tests/test_bread.py",
+   "label": "tests.test_bread",
+   "kind": "NORMAL",
+   "status": "active"
+  },
+  "T-LOC-001-FUNC-001": {
+   "features": [
+    "F-LOC-001"
+   ],
+   "file": "tests/test_loc.py",
+   "label": "tests.test_loc",
+   "kind": "NORMAL",
+   "status": "active"
+  },
+  "T-LOC-002-FUNC-001": {
+   "features": [
+    "F-LOC-002",
+    "F-LOC-003"
+   ],
+   "file": "tests/test_loc.py",
+   "label": "tests.test_loc",
+   "kind": "NORMAL",
+   "status": "active"
+  },
+  "T-LOC-004-STATE-001": {
+   "features": [
+    "F-LOC-004"
+   ],
+   "file": "tests/test_loc.py",
+   "label": "tests.test_loc",
+   "kind": "STATE",
+   "status": "active"
+  },
+  "T-LOC-004-STATE-002": {
+   "features": [
+    "F-LOC-001",
+    "F-LOC-004"
+   ],
+   "file": "tests/test_loc.py",
+   "label": "tests.test_loc",
+   "kind": "STATE",
+   "status": "active"
+  },
+  "T-SEARCH-001-FUNC-001": {
+   "features": [
+    "F-SEARCH-001"
+   ],
+   "file": "tests/test_search.py",
+   "label": "tests.test_search",
+   "kind": "NORMAL",
+   "status": "active"
+  },
+  "T-SEARCH-002-FUNC-001": {
+   "features": [
+    "F-SEARCH-002",
+    "F-SEARCH-003"
+   ],
+   "file": "tests/test_search.py",
+   "label": "tests.test_search",
+   "kind": "NORMAL",
+   "status": "active"
+  },
+  "T-SEARCH-003-EDGE-001": {
+   "features": [
+    "F-SEARCH-003"
+   ],
+   "file": "tests/test_search.py",
+   "label": "tests.test_search",
+   "kind": "EDGE",
+   "status": "active"
+  },
+  "T-SEARCH-004-MISSING-001": {
+   "features": [
+    "F-SEARCH-004"
+   ],
+   "file": "tests/test_search.py",
+   "label": "tests.test_search",
+   "kind": "MISSING",
+   "status": "active"
+  },
+  "T-SEARCH-005-EDGE-001": {
+   "features": [
+    "F-SEARCH-005"
+   ],
+   "file": "tests/test_search.py",
+   "label": "tests.test_search",
+   "kind": "EDGE",
+   "status": "active"
+  },
+  "T-SEARCH-006-STATE-001": {
+   "features": [
+    "F-SEARCH-006"
+   ],
+   "file": "tests/test_search.py",
+   "label": "tests.test_search",
+   "kind": "STATE",
+   "status": "active"
+  },
+  "T-CONTACT-001-FUNC-001": {
+   "features": [
+    "F-CONTACT-001"
+   ],
+   "file": "tests/test_contact.py",
+   "label": "tests.test_contact",
+   "kind": "NORMAL",
+   "status": "active"
+  },
+  "T-CONTACT-002-FUNC-001": {
+   "features": [
+    "F-CONTACT-002"
+   ],
+   "file": "tests/test_contact.py",
+   "label": "tests.test_contact",
+   "kind": "NORMAL",
+   "status": "active"
+  },
+  "T-CONTACT-003-INVALID-001": {
+   "features": [
+    "F-CONTACT-003"
+   ],
+   "file": "tests/test_contact.py",
+   "label": "tests.test_contact",
+   "kind": "INVALID",
+   "status": "active"
+  },
+  "T-API-001-FUNC-001": {
+   "features": [
+    "F-API-001"
+   ],
+   "file": "tests/test_api.py",
+   "label": "tests.test_api",
+   "kind": "NORMAL",
+   "status": "active"
+  },
+  "T-API-002-FUNC-001": {
+   "features": [
+    "F-API-002"
+   ],
+   "file": "tests/test_api.py",
+   "label": "tests.test_api",
+   "kind": "NORMAL",
+   "status": "active"
+  },
+  "T-API-003-FUNC-001": {
+   "features": [
+    "F-API-003"
+   ],
+   "file": "tests/test_api.py",
+   "label": "tests.test_api",
+   "kind": "NORMAL",
+   "status": "active"
+  },
+  "T-API-004-INVALID-001": {
+   "features": [
+    "F-API-004"
+   ],
+   "file": "tests/test_api.py",
+   "label": "tests.test_api",
+   "kind": "INVALID",
+   "status": "active"
+  },
+  "T-API-005-FUNC-001": {
+   "features": [
+    "F-API-005"
+   ],
+   "file": "tests/test_api.py",
+   "label": "tests.test_api",
+   "kind": "NORMAL",
+   "status": "active"
+  },
+  "T-API-006-FUNC-001": {
+   "features": [
+    "F-API-006"
+   ],
+   "file": "tests/test_api.py",
+   "label": "tests.test_api",
+   "kind": "NORMAL",
+   "status": "active"
+  },
+  "T-DATA-001-FUNC-001": {
+   "features": [
+    "F-DATA-001",
+    "F-DATA-002",
+    "F-DATA-003"
+   ],
+   "file": "tests/test_data.py",
+   "label": "tests.test_data",
+   "kind": "STATE",
+   "status": "active"
+  },
+  "T-DATA-004-FUNC-001": {
+   "features": [
+    "F-DATA-004",
+    "F-BREAD-003",
+    "F-BLOG-005",
+    "F-LOC-003"
+   ],
+   "file": "tests/test_data.py",
+   "label": "tests.test_data",
+   "kind": "STATE",
+   "status": "active"
+  }
+ }
+}

@@ -1,0 +1,2240 @@
+{
+ "T-SEARCH-001-FUNC-001|/": {
+  "forms": [
+   {
+    "action": "/search",
+    "fields": [
+     [
+      "input",
+      "text",
+      "q",
+      false
+     ]
+    ],
+    "method": "get"
+   }
+  ],
+  "status": 200
+ },
+ "T-SEARCH-001-FUNC-001|/blog/": {
+  "forms": [
+   {
+    "action": "/search",
+    "fields": [
+     [
+      "input",
+      "text",
+      "q",
+      false
+     ]
+    ],
+    "method": "get"
+   }
+  ],
+  "status": 200
+ },
+ "T-SEARCH-002-FUNC-001|/search/?q=BREAD": {
+  "links": [
+   [
+    "The Wagtail Bakery",
+    "/",
+    false
+   ],
+   [
+    "",
+    "#",
+    false
+   ],
+   [
+    "Breads",
+    "/breads/",
+    false
+   ],
+   [
+    "Locations",
+    "/locations/",
+    false
+   ],
+   [
+    "Blog",
+    "/blog/",
+    false
+   ],
+   [
+    "Gallery",
+    "/gallery/",
+    false
+   ],
+   [
+    "Contact Us",
+    "/contact-us/",
+    false
+   ],
+   [
+    "About",
+    "/about/",
+    false
+   ],
+   [
+    "Bagel",
+    "/breads/bagel/",
+    false
+   ],
+   [
+    "Black bread",
+    "/breads/black-bread/",
+    false
+   ],
+   [
+    "Bread and Circuses",
+    "/blog/bread-circuses/",
+    false
+   ],
+   [
+    "The Great Icelandic Baking Show",
+    "/blog/icelandic-baking/",
+    false
+   ],
+   [
+    "The Joy of (Baking) Soda",
+    "/blog/joy-baking-soda/",
+    false
+   ],
+   [
+    "The Greatest Thing Since Sliced Bread",
+    "/blog/sliced-bread/",
+    false
+   ],
+   [
+    "",
+    "https://github.com/wagtail/wagtail",
+    false
+   ],
+   [
+    "",
+    "https://twitter.com/wagtailcms",
+    false
+   ],
+   [
+    "",
+    "https://wagtail.org/",
+    false
+   ]
+  ],
+  "meta": "",
+  "status": 200,
+  "text": [
+   "The Wagtail Bakery",
+   "Toggle navigation",
+   "Breads",
+   "Locations",
+   "Blog",
+   "Gallery",
+   "Contact Us",
+   "About",
+   "Search results",
+   "You searched for “BREAD”",
+   "Bread Bagel",
+   "Bread Black bread",
+   "Blog post: Bread and Circuses",
+   "Blog post: The Great Icelandic Baking Show",
+   "Blog post: The Joy of (Baking) Soda",
+   "Blog post: The Greatest Thing Since Sliced Bread",
+   "Copyright The Wagtail Bakery, 2019. All rights reserved.",
+   "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+  ],
+  "title": "Wagtail demo bakery"
+ },
+ "T-SEARCH-002-FUNC-001|/search/?q=Bread": {
+  "links": [
+   [
+    "The Wagtail Bakery",
+    "/",
+    false
+   ],
+   [
+    "",
+    "#",
+    false
+   ],
+   [
+    "Breads",
+    "/breads/",
+    false
+   ],
+   [
+    "Locations",
+    "/locations/",
+    false
+   ],
+   [
+    "Blog",
+    "/blog/",
+    false
+   ],
+   [
+    "Gallery",
+    "/gallery/",
+    false
+   ],
+   [
+    "Contact Us",
+    "/contact-us/",
+    false
+   ],
+   [
+    "About",
+    "/about/",
+    false
+   ],
+   [
+    "Bagel",
+    "/breads/bagel/",
+    false
+   ],
+   [
+    "Black bread",
+    "/breads/black-bread/",
+    false
+   ],
+   [
+    "Bread and Circuses",
+    "/blog/bread-circuses/",
+    false
+   ],
+   [
+    "The Great Icelandic Baking Show",
+    "/blog/icelandic-baking/",
+    false
+   ],
+   [
+    "The Joy of (Baking) Soda",
+    "/blog/joy-baking-soda/",
+    false
+   ],
+   [
+    "The Greatest Thing Since Sliced Bread",
+    "/blog/sliced-bread/",
+    false
+   ],
+   [
+    "",
+    "https://github.com/wagtail/wagtail",
+    false
+   ],
+   [
+    "",
+    "https://twitter.com/wagtailcms",
+    false
+   ],
+   [
+    "",
+    "https://wagtail.org/",
+    false
+   ]
+  ],
+  "meta": "",
+  "status": 200,
+  "text": [
+   "The Wagtail Bakery",
+   "Toggle navigation",
+   "Breads",
+   "Locations",
+   "Blog",
+   "Gallery",
+   "Contact Us",
+   "About",
+   "Search results",
+   "You searched for “Bread”",
+   "Bread Bagel",
+   "Bread Black bread",
+   "Blog post: Bread and Circuses",
+   "Blog post: The Great Icelandic Baking Show",
+   "Blog post: The Joy of (Baking) Soda",
+   "Blog post: The Greatest Thing Since Sliced Bread",
+   "Copyright The Wagtail Bakery, 2019. All rights reserved.",
+   "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+  ],
+  "title": "Wagtail demo bakery"
+ },
+ "T-SEARCH-002-FUNC-001|/search/?q=Hof": {
+  "links": [
+   [
+    "The Wagtail Bakery",
+    "/",
+    false
+   ],
+   [
+    "",
+    "#",
+    false
+   ],
+   [
+    "Breads",
+    "/breads/",
+    false
+   ],
+   [
+    "Locations",
+    "/locations/",
+    false
+   ],
+   [
+    "Blog",
+    "/blog/",
+    false
+   ],
+   [
+    "Gallery",
+    "/gallery/",
+    false
+   ],
+   [
+    "Contact Us",
+    "/contact-us/",
+    false
+   ],
+   [
+    "About",
+    "/about/",
+    false
+   ],
+   [
+    "Hof",
+    "/locations/new-york/",
+    false
+   ],
+   [
+    "",
+    "https://github.com/wagtail/wagtail",
+    false
+   ],
+   [
+    "",
+    "https://twitter.com/wagtailcms",
+    false
+   ],
+   [
+    "",
+    "https://wagtail.org/",
+    false
+   ]
+  ],
+  "meta": "",
+  "status": 200,
+  "text": [
+   "The Wagtail Bakery",
+   "Toggle navigation",
+   "Breads",
+   "Locations",
+   "Blog",
+   "Gallery",
+   "Contact Us",
+   "About",
+   "Search results",
+   "You searched for “Hof”",
+   "Location: Hof",
+   "Copyright The Wagtail Bakery, 2019. All rights reserved.",
+   "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+  ],
+  "title": "Wagtail demo bakery"
+ },
+ "T-SEARCH-002-FUNC-001|/search/?q=Iceland": {
+  "links": [
+   [
+    "The Wagtail Bakery",
+    "/",
+    false
+   ],
+   [
+    "",
+    "#",
+    false
+   ],
+   [
+    "Breads",
+    "/breads/",
+    false
+   ],
+   [
+    "Locations",
+    "/locations/",
+    false
+   ],
+   [
+    "Blog",
+    "/blog/",
+    false
+   ],
+   [
+    "Gallery",
+    "/gallery/",
+    false
+   ],
+   [
+    "Contact Us",
+    "/contact-us/",
+    false
+   ],
+   [
+    "About",
+    "/about/",
+    false
+   ],
+   [
+    "Hof",
+    "/locations/new-york/",
+    false
+   ],
+   [
+    "Reykjavik",
+    "/locations/reykjavik/",
+    false
+   ],
+   [
+    "Vik",
+    "/locations/london/",
+    false
+   ],
+   [
+    "Selfoss",
+    "/locations/wellington/",
+    false
+   ],
+   [
+    "Höfn",
+    "/locations/hofn/",
+    false
+   ],
+   [
+    "Akranes",
+    "/locations/akranes/",
+    false
+   ],
+   [
+    "The Great Icelandic Baking Show",
+    "/blog/icelandic-baking/",
+    false
+   ],
+   [
+    "",
+    "https://github.com/wagtail/wagtail",
+    false
+   ],
+   [
+    "",
+    "https://twitter.com/wagtailcms",
+    false
+   ],
+   [
+    "",
+    "https://wagtail.org/",
+    false
+   ]
+  ],
+  "meta": "",
+  "status": 200,
+  "text": [
+   "The Wagtail Bakery",
+   "Toggle navigation",
+   "Breads",
+   "Locations",
+   "Blog",
+   "Gallery",
+   "Contact Us",
+   "About",
+   "Search results",
+   "You searched for “Iceland”",
+   "Location: Hof",
+   "Location: Reykjavik",
+   "Location: Vik",
+   "Location: Selfoss",
+   "Location: Höfn",
+   "Location: Akranes",
+   "Blog post: The Great Icelandic Baking Show",
+   "Copyright The Wagtail Bakery, 2019. All rights reserved.",
+   "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+  ],
+  "title": "Wagtail demo bakery"
+ },
+ "T-SEARCH-002-FUNC-001|/search/?q=baking": {
+  "links": [
+   [
+    "The Wagtail Bakery",
+    "/",
+    false
+   ],
+   [
+    "",
+    "#",
+    false
+   ],
+   [
+    "Breads",
+    "/breads/",
+    false
+   ],
+   [
+    "Locations",
+    "/locations/",
+    false
+   ],
+   [
+    "Blog",
+    "/blog/",
+    false
+   ],
+   [
+    "Gallery",
+    "/gallery/",
+    false
+   ],
+   [
+    "Contact Us",
+    "/contact-us/",
+    false
+   ],
+   [
+    "About",
+    "/about/",
+    false
+   ],
+   [
+    "Bammy",
+    "/breads/bammy/",
+    false
+   ],
+   [
+    "Tracking Wild Yeast",
+    "/blog/wild-yeast/",
+    false
+   ],
+   [
+    "Bread and Circuses",
+    "/blog/bread-circuses/",
+    false
+   ],
+   [
+    "The Great Icelandic Baking Show",
+    "/blog/icelandic-baking/",
+    false
+   ],
+   [
+    "The Joy of (Baking) Soda",
+    "/blog/joy-baking-soda/",
+    false
+   ],
+   [
+    "",
+    "https://github.com/wagtail/wagtail",
+    false
+   ],
+   [
+    "",
+    "https://twitter.com/wagtailcms",
+    false
+   ],
+   [
+    "",
+    "https://wagtail.org/",
+    false
+   ]
+  ],
+  "meta": "",
+  "status": 200,
+  "text": [
+   "The Wagtail Bakery",
+   "Toggle navigation",
+   "Breads",
+   "Locations",
+   "Blog",
+   "Gallery",
+   "Contact Us",
+   "About",
+   "Search results",
+   "You searched for “baking”",
+   "Bread Bammy",
+   "Blog post: Tracking Wild Yeast",
+   "Blog post: Bread and Circuses",
+   "Blog post: The Great Icelandic Baking Show",
+   "Blog post: The Joy of (Baking) Soda",
+   "Copyright The Wagtail Bakery, 2019. All rights reserved.",
+   "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+  ],
+  "title": "Wagtail demo bakery"
+ },
+ "T-SEARCH-002-FUNC-001|/search/?q=bread": {
+  "links": [
+   [
+    "The Wagtail Bakery",
+    "/",
+    false
+   ],
+   [
+    "",
+    "#",
+    false
+   ],
+   [
+    "Breads",
+    "/breads/",
+    false
+   ],
+   [
+    "Locations",
+    "/locations/",
+    false
+   ],
+   [
+    "Blog",
+    "/blog/",
+    false
+   ],
+   [
+    "Gallery",
+    "/gallery/",
+    false
+   ],
+   [
+    "Contact Us",
+    "/contact-us/",
+    false
+   ],
+   [
+    "About",
+    "/about/",
+    false
+   ],
+   [
+    "Bagel",
+    "/breads/bagel/",
+    false
+   ],
+   [
+    "Black bread",
+    "/breads/black-bread/",
+    false
+   ],
+   [
+    "Bread and Circuses",
+    "/blog/bread-circuses/",
+    false
+   ],
+   [
+    "The Great Icelandic Baking Show",
+    "/blog/icelandic-baking/",
+    false
+   ],
+   [
+    "The Joy of (Baking) Soda",
+    "/blog/joy-baking-soda/",
+    false
+   ],
+   [
+    "The Greatest Thing Since Sliced Bread",
+    "/blog/sliced-bread/",
+    false
+   ],
+   [
+    "",
+    "https://github.com/wagtail/wagtail",
+    false
+   ],
+   [
+    "",
+    "https://twitter.com/wagtailcms",
+    false
+   ],
+   [
+    "",
+    "https://wagtail.org/",
+    false
+   ]
+  ],
+  "meta": "",
+  "status": 200,
+  "text": [
+   "The Wagtail Bakery",
+   "Toggle navigation",
+   "Breads",
+   "Locations",
+   "Blog",
+   "Gallery",
+   "Contact Us",
+   "About",
+   "Search results",
+   "You searched for “bread”",
+   "Bread Bagel",
+   "Bread Black bread",
+   "Blog post: Bread and Circuses",
+   "Blog post: The Great Icelandic Baking Show",
+   "Blog post: The Joy of (Baking) Soda",
+   "Blog post: The Greatest Thing Since Sliced Bread",
+   "Copyright The Wagtail Bakery, 2019. All rights reserved.",
+   "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+  ],
+  "title": "Wagtail demo bakery"
+ },
+ "T-SEARCH-002-FUNC-001|/search/?q=wellington": {
+  "links": [
+   [
+    "The Wagtail Bakery",
+    "/",
+    false
+   ],
+   [
+    "",
+    "#",
+    false
+   ],
+   [
+    "Breads",
+    "/breads/",
+    false
+   ],
+   [
+    "Locations",
+    "/locations/",
+    false
+   ],
+   [
+    "Blog",
+    "/blog/",
+    false
+   ],
+   [
+    "Gallery",
+    "/gallery/",
+    false
+   ],
+   [
+    "Contact Us",
+    "/contact-us/",
+    false
+   ],
+   [
+    "About",
+    "/about/",
+    false
+   ],
+   [
+    "",
+    "https://github.com/wagtail/wagtail",
+    false
+   ],
+   [
+    "",
+    "https://twitter.com/wagtailcms",
+    false
+   ],
+   [
+    "",
+    "https://wagtail.org/",
+    false
+   ]
+  ],
+  "meta": "",
+  "status": 200,
+  "text": [
+   "The Wagtail Bakery",
+   "Toggle navigation",
+   "Breads",
+   "Locations",
+   "Blog",
+   "Gallery",
+   "Contact Us",
+   "About",
+   "Search results",
+   "No results found",
+   "Copyright The Wagtail Bakery, 2019. All rights reserved.",
+   "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+  ],
+  "title": "Wagtail demo bakery"
+ },
+ "T-SEARCH-002-FUNC-001|/search/?q=yeast": {
+  "links": [
+   [
+    "The Wagtail Bakery",
+    "/",
+    false
+   ],
+   [
+    "",
+    "#",
+    false
+   ],
+   [
+    "Breads",
+    "/breads/",
+    false
+   ],
+   [
+    "Locations",
+    "/locations/",
+    false
+   ],
+   [
+    "Blog",
+    "/blog/",
+    false
+   ],
+   [
+    "Gallery",
+    "/gallery/",
+    false
+   ],
+   [
+    "Contact Us",
+    "/contact-us/",
+    false
+   ],
+   [
+    "About",
+    "/about/",
+    false
+   ],
+   [
+    "Tracking Wild Yeast",
+    "/blog/wild-yeast/",
+    false
+   ],
+   [
+    "",
+    "https://github.com/wagtail/wagtail",
+    false
+   ],
+   [
+    "",
+    "https://twitter.com/wagtailcms",
+    false
+   ],
+   [
+    "",
+    "https://wagtail.org/",
+    false
+   ]
+  ],
+  "meta": "",
+  "status": 200,
+  "text": [
+   "The Wagtail Bakery",
+   "Toggle navigation",
+   "Breads",
+   "Locations",
+   "Blog",
+   "Gallery",
+   "Contact Us",
+   "About",
+   "Search results",
+   "You searched for “yeast”",
+   "Blog post: Tracking Wild Yeast",
+   "Copyright The Wagtail Bakery, 2019. All rights reserved.",
+   "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+  ],
+  "title": "Wagtail demo bakery"
+ },
+ "T-SEARCH-003-EDGE-001|/search/?q=a": {
+  "links": [
+   [
+    "The Wagtail Bakery",
+    "/",
+    false
+   ],
+   [
+    "",
+    "#",
+    false
+   ],
+   [
+    "Breads",
+    "/breads/",
+    false
+   ],
+   [
+    "Locations",
+    "/locations/",
+    false
+   ],
+   [
+    "Blog",
+    "/blog/",
+    false
+   ],
+   [
+    "Gallery",
+    "/gallery/",
+    false
+   ],
+   [
+    "Contact Us",
+    "/contact-us/",
+    false
+   ],
+   [
+    "About",
+    "/about/",
+    false
+   ],
+   [
+    "Tracking Wild Yeast",
+    "/blog/wild-yeast/",
+    false
+   ],
+   [
+    "Bread and Circuses",
+    "/blog/bread-circuses/",
+    false
+   ],
+   [
+    "The Great Icelandic Baking Show",
+    "/blog/icelandic-baking/",
+    false
+   ],
+   [
+    "The Greatest Thing Since Sliced Bread",
+    "/blog/sliced-bread/",
+    false
+   ],
+   [
+    "Desserts with Benefits",
+    "/blog/desserts-benefits/",
+    false
+   ],
+   [
+    "",
+    "https://github.com/wagtail/wagtail",
+    false
+   ],
+   [
+    "",
+    "https://twitter.com/wagtailcms",
+    false
+   ],
+   [
+    "",
+    "https://wagtail.org/",
+    false
+   ]
+  ],
+  "meta": "",
+  "status": 200,
+  "text": [
+   "The Wagtail Bakery",
+   "Toggle navigation",
+   "Breads",
+   "Locations",
+   "Blog",
+   "Gallery",
+   "Contact Us",
+   "About",
+   "Search results",
+   "You searched for “a”",
+   "Blog post: Tracking Wild Yeast",
+   "Blog post: Bread and Circuses",
+   "Blog post: The Great Icelandic Baking Show",
+   "Blog post: The Greatest Thing Since Sliced Bread",
+   "Blog post: Desserts with Benefits",
+   "Copyright The Wagtail Bakery, 2019. All rights reserved.",
+   "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+  ],
+  "title": "Wagtail demo bakery"
+ },
+ "T-SEARCH-003-EDGE-001|/search/?q=ba": {
+  "links": [
+   [
+    "The Wagtail Bakery",
+    "/",
+    false
+   ],
+   [
+    "",
+    "#",
+    false
+   ],
+   [
+    "Breads",
+    "/breads/",
+    false
+   ],
+   [
+    "Locations",
+    "/locations/",
+    false
+   ],
+   [
+    "Blog",
+    "/blog/",
+    false
+   ],
+   [
+    "Gallery",
+    "/gallery/",
+    false
+   ],
+   [
+    "Contact Us",
+    "/contact-us/",
+    false
+   ],
+   [
+    "About",
+    "/about/",
+    false
+   ],
+   [
+    "",
+    "https://github.com/wagtail/wagtail",
+    false
+   ],
+   [
+    "",
+    "https://twitter.com/wagtailcms",
+    false
+   ],
+   [
+    "",
+    "https://wagtail.org/",
+    false
+   ]
+  ],
+  "meta": "",
+  "status": 200,
+  "text": [
+   "The Wagtail Bakery",
+   "Toggle navigation",
+   "Breads",
+   "Locations",
+   "Blog",
+   "Gallery",
+   "Contact Us",
+   "About",
+   "Search results",
+   "No results found",
+   "Copyright The Wagtail Bakery, 2019. All rights reserved.",
+   "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+  ],
+  "title": "Wagtail demo bakery"
+ },
+ "T-SEARCH-003-EDGE-001|/search/?q=bre": {
+  "links": [
+   [
+    "The Wagtail Bakery",
+    "/",
+    false
+   ],
+   [
+    "",
+    "#",
+    false
+   ],
+   [
+    "Breads",
+    "/breads/",
+    false
+   ],
+   [
+    "Locations",
+    "/locations/",
+    false
+   ],
+   [
+    "Blog",
+    "/blog/",
+    false
+   ],
+   [
+    "Gallery",
+    "/gallery/",
+    false
+   ],
+   [
+    "Contact Us",
+    "/contact-us/",
+    false
+   ],
+   [
+    "About",
+    "/about/",
+    false
+   ],
+   [
+    "",
+    "https://github.com/wagtail/wagtail",
+    false
+   ],
+   [
+    "",
+    "https://twitter.com/wagtailcms",
+    false
+   ],
+   [
+    "",
+    "https://wagtail.org/",
+    false
+   ]
+  ],
+  "meta": "",
+  "status": 200,
+  "text": [
+   "The Wagtail Bakery",
+   "Toggle navigation",
+   "Breads",
+   "Locations",
+   "Blog",
+   "Gallery",
+   "Contact Us",
+   "About",
+   "Search results",
+   "No results found",
+   "Copyright The Wagtail Bakery, 2019. All rights reserved.",
+   "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+  ],
+  "title": "Wagtail demo bakery"
+ },
+ "T-SEARCH-003-EDGE-001|/search/?q=brea": {
+  "links": [
+   [
+    "The Wagtail Bakery",
+    "/",
+    false
+   ],
+   [
+    "",
+    "#",
+    false
+   ],
+   [
+    "Breads",
+    "/breads/",
+    false
+   ],
+   [
+    "Locations",
+    "/locations/",
+    false
+   ],
+   [
+    "Blog",
+    "/blog/",
+    false
+   ],
+   [
+    "Gallery",
+    "/gallery/",
+    false
+   ],
+   [
+    "Contact Us",
+    "/contact-us/",
+    false
+   ],
+   [
+    "About",
+    "/about/",
+    false
+   ],
+   [
+    "",
+    "https://github.com/wagtail/wagtail",
+    false
+   ],
+   [
+    "",
+    "https://twitter.com/wagtailcms",
+    false
+   ],
+   [
+    "",
+    "https://wagtail.org/",
+    false
+   ]
+  ],
+  "meta": "",
+  "status": 200,
+  "text": [
+   "The Wagtail Bakery",
+   "Toggle navigation",
+   "Breads",
+   "Locations",
+   "Blog",
+   "Gallery",
+   "Contact Us",
+   "About",
+   "Search results",
+   "No results found",
+   "Copyright The Wagtail Bakery, 2019. All rights reserved.",
+   "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+  ],
+  "title": "Wagtail demo bakery"
+ },
+ "T-SEARCH-003-EDGE-001|/search/?q=breads": {
+  "links": [
+   [
+    "The Wagtail Bakery",
+    "/",
+    false
+   ],
+   [
+    "",
+    "#",
+    false
+   ],
+   [
+    "Breads",
+    "/breads/",
+    false
+   ],
+   [
+    "Locations",
+    "/locations/",
+    false
+   ],
+   [
+    "Blog",
+    "/blog/",
+    false
+   ],
+   [
+    "Gallery",
+    "/gallery/",
+    false
+   ],
+   [
+    "Contact Us",
+    "/contact-us/",
+    false
+   ],
+   [
+    "About",
+    "/about/",
+    false
+   ],
+   [
+    "Arepa",
+    "/breads/arepa/",
+    false
+   ],
+   [
+    "Bread and Circuses",
+    "/blog/bread-circuses/",
+    false
+   ],
+   [
+    "The Joy of (Baking) Soda",
+    "/blog/joy-baking-soda/",
+    false
+   ],
+   [
+    "The Greatest Thing Since Sliced Bread",
+    "/blog/sliced-bread/",
+    false
+   ],
+   [
+    "",
+    "https://github.com/wagtail/wagtail",
+    false
+   ],
+   [
+    "",
+    "https://twitter.com/wagtailcms",
+    false
+   ],
+   [
+    "",
+    "https://wagtail.org/",
+    false
+   ]
+  ],
+  "meta": "",
+  "status": 200,
+  "text": [
+   "The Wagtail Bakery",
+   "Toggle navigation",
+   "Breads",
+   "Locations",
+   "Blog",
+   "Gallery",
+   "Contact Us",
+   "About",
+   "Search results",
+   "You searched for “breads”",
+   "Bread Arepa",
+   "Blog post: Bread and Circuses",
+   "Blog post: The Joy of (Baking) Soda",
+   "Blog post: The Greatest Thing Since Sliced Bread",
+   "Copyright The Wagtail Bakery, 2019. All rights reserved.",
+   "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+  ],
+  "title": "Wagtail demo bakery"
+ },
+ "T-SEARCH-003-EDGE-001|/search/?q=the": {
+  "links": [
+   [
+    "The Wagtail Bakery",
+    "/",
+    false
+   ],
+   [
+    "",
+    "#",
+    false
+   ],
+   [
+    "Breads",
+    "/breads/",
+    false
+   ],
+   [
+    "Locations",
+    "/locations/",
+    false
+   ],
+   [
+    "Blog",
+    "/blog/",
+    false
+   ],
+   [
+    "Gallery",
+    "/gallery/",
+    false
+   ],
+   [
+    "Contact Us",
+    "/contact-us/",
+    false
+   ],
+   [
+    "About",
+    "/about/",
+    false
+   ],
+   [
+    "Tracking Wild Yeast",
+    "/blog/wild-yeast/",
+    false
+   ],
+   [
+    "Bread and Circuses",
+    "/blog/bread-circuses/",
+    false
+   ],
+   [
+    "The Great Icelandic Baking Show",
+    "/blog/icelandic-baking/",
+    false
+   ],
+   [
+    "The Joy of (Baking) Soda",
+    "/blog/joy-baking-soda/",
+    false
+   ],
+   [
+    "The Greatest Thing Since Sliced Bread",
+    "/blog/sliced-bread/",
+    false
+   ],
+   [
+    "Desserts with Benefits",
+    "/blog/desserts-benefits/",
+    false
+   ],
+   [
+    "",
+    "https://github.com/wagtail/wagtail",
+    false
+   ],
+   [
+    "",
+    "https://twitter.com/wagtailcms",
+    false
+   ],
+   [
+    "",
+    "https://wagtail.org/",
+    false
+   ]
+  ],
+  "meta": "",
+  "status": 200,
+  "text": [
+   "The Wagtail Bakery",
+   "Toggle navigation",
+   "Breads",
+   "Locations",
+   "Blog",
+   "Gallery",
+   "Contact Us",
+   "About",
+   "Search results",
+   "You searched for “the”",
+   "Blog post: Tracking Wild Yeast",
+   "Blog post: Bread and Circuses",
+   "Blog post: The Great Icelandic Baking Show",
+   "Blog post: The Joy of (Baking) Soda",
+   "Blog post: The Greatest Thing Since Sliced Bread",
+   "Blog post: Desserts with Benefits",
+   "Copyright The Wagtail Bakery, 2019. All rights reserved.",
+   "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+  ],
+  "title": "Wagtail demo bakery"
+ },
+ "T-SEARCH-004-MISSING-001|/search/": {
+  "links": [
+   [
+    "The Wagtail Bakery",
+    "/",
+    false
+   ],
+   [
+    "",
+    "#",
+    false
+   ],
+   [
+    "Breads",
+    "/breads/",
+    false
+   ],
+   [
+    "Locations",
+    "/locations/",
+    false
+   ],
+   [
+    "Blog",
+    "/blog/",
+    false
+   ],
+   [
+    "Gallery",
+    "/gallery/",
+    false
+   ],
+   [
+    "Contact Us",
+    "/contact-us/",
+    false
+   ],
+   [
+    "About",
+    "/about/",
+    false
+   ],
+   [
+    "",
+    "https://github.com/wagtail/wagtail",
+    false
+   ],
+   [
+    "",
+    "https://twitter.com/wagtailcms",
+    false
+   ],
+   [
+    "",
+    "https://wagtail.org/",
+    false
+   ]
+  ],
+  "meta": "",
+  "status": 200,
+  "text": [
+   "The Wagtail Bakery",
+   "Toggle navigation",
+   "Breads",
+   "Locations",
+   "Blog",
+   "Gallery",
+   "Contact Us",
+   "About",
+   "Search results",
+   "You didn’t search for anything!",
+   "Copyright The Wagtail Bakery, 2019. All rights reserved.",
+   "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+  ],
+  "title": "Wagtail demo bakery"
+ },
+ "T-SEARCH-004-MISSING-001|/search/?q=": {
+  "links": [
+   [
+    "The Wagtail Bakery",
+    "/",
+    false
+   ],
+   [
+    "",
+    "#",
+    false
+   ],
+   [
+    "Breads",
+    "/breads/",
+    false
+   ],
+   [
+    "Locations",
+    "/locations/",
+    false
+   ],
+   [
+    "Blog",
+    "/blog/",
+    false
+   ],
+   [
+    "Gallery",
+    "/gallery/",
+    false
+   ],
+   [
+    "Contact Us",
+    "/contact-us/",
+    false
+   ],
+   [
+    "About",
+    "/about/",
+    false
+   ],
+   [
+    "",
+    "https://github.com/wagtail/wagtail",
+    false
+   ],
+   [
+    "",
+    "https://twitter.com/wagtailcms",
+    false
+   ],
+   [
+    "",
+    "https://wagtail.org/",
+    false
+   ]
+  ],
+  "meta": "",
+  "status": 200,
+  "text": [
+   "The Wagtail Bakery",
+   "Toggle navigation",
+   "Breads",
+   "Locations",
+   "Blog",
+   "Gallery",
+   "Contact Us",
+   "About",
+   "Search results",
+   "You didn’t search for anything!",
+   "Copyright The Wagtail Bakery, 2019. All rights reserved.",
+   "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+  ],
+  "title": "Wagtail demo bakery"
+ },
+ "T-SEARCH-004-MISSING-001|/search/?q=%20": {
+  "links": [],
+  "meta": "",
+  "status": 500,
+  "text": [
+   "Internal server error",
+   "Sorry, there seems to be an error. Please try again soon."
+  ],
+  "title": "Internal server error"
+ },
+ "T-SEARCH-004-MISSING-001|/search/?q=%3Cb%3E": {
+  "links": [
+   [
+    "The Wagtail Bakery",
+    "/",
+    false
+   ],
+   [
+    "",
+    "#",
+    false
+   ],
+   [
+    "Breads",
+    "/breads/",
+    false
+   ],
+   [
+    "Locations",
+    "/locations/",
+    false
+   ],
+   [
+    "Blog",
+    "/blog/",
+    false
+   ],
+   [
+    "Gallery",
+    "/gallery/",
+    false
+   ],
+   [
+    "Contact Us",
+    "/contact-us/",
+    false
+   ],
+   [
+    "About",
+    "/about/",
+    false
+   ],
+   [
+    "",
+    "https://github.com/wagtail/wagtail",
+    false
+   ],
+   [
+    "",
+    "https://twitter.com/wagtailcms",
+    false
+   ],
+   [
+    "",
+    "https://wagtail.org/",
+    false
+   ]
+  ],
+  "meta": "",
+  "status": 200,
+  "text": [
+   "The Wagtail Bakery",
+   "Toggle navigation",
+   "Breads",
+   "Locations",
+   "Blog",
+   "Gallery",
+   "Contact Us",
+   "About",
+   "Search results",
+   "No results found",
+   "Copyright The Wagtail Bakery, 2019. All rights reserved.",
+   "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+  ],
+  "title": "Wagtail demo bakery"
+ },
+ "T-SEARCH-004-MISSING-001|/search/?q=zzzz-nothing": {
+  "links": [
+   [
+    "The Wagtail Bakery",
+    "/",
+    false
+   ],
+   [
+    "",
+    "#",
+    false
+   ],
+   [
+    "Breads",
+    "/breads/",
+    false
+   ],
+   [
+    "Locations",
+    "/locations/",
+    false
+   ],
+   [
+    "Blog",
+    "/blog/",
+    false
+   ],
+   [
+    "Gallery",
+    "/gallery/",
+    false
+   ],
+   [
+    "Contact Us",
+    "/contact-us/",
+    false
+   ],
+   [
+    "About",
+    "/about/",
+    false
+   ],
+   [
+    "",
+    "https://github.com/wagtail/wagtail",
+    false
+   ],
+   [
+    "",
+    "https://twitter.com/wagtailcms",
+    false
+   ],
+   [
+    "",
+    "https://wagtail.org/",
+    false
+   ]
+  ],
+  "meta": "",
+  "status": 200,
+  "text": [
+   "The Wagtail Bakery",
+   "Toggle navigation",
+   "Breads",
+   "Locations",
+   "Blog",
+   "Gallery",
+   "Contact Us",
+   "About",
+   "Search results",
+   "No results found",
+   "Copyright The Wagtail Bakery, 2019. All rights reserved.",
+   "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+  ],
+  "title": "Wagtail demo bakery"
+ },
+ "T-SEARCH-005-EDGE-001|/search/?q=a&page=1": {
+  "links": [
+   [
+    "The Wagtail Bakery",
+    "/",
+    false
+   ],
+   [
+    "",
+    "#",
+    false
+   ],
+   [
+    "Breads",
+    "/breads/",
+    false
+   ],
+   [
+    "Locations",
+    "/locations/",
+    false
+   ],
+   [
+    "Blog",
+    "/blog/",
+    false
+   ],
+   [
+    "Gallery",
+    "/gallery/",
+    false
+   ],
+   [
+    "Contact Us",
+    "/contact-us/",
+    false
+   ],
+   [
+    "About",
+    "/about/",
+    false
+   ],
+   [
+    "Tracking Wild Yeast",
+    "/blog/wild-yeast/",
+    false
+   ],
+   [
+    "Bread and Circuses",
+    "/blog/bread-circuses/",
+    false
+   ],
+   [
+    "The Great Icelandic Baking Show",
+    "/blog/icelandic-baking/",
+    false
+   ],
+   [
+    "The Greatest Thing Since Sliced Bread",
+    "/blog/sliced-bread/",
+    false
+   ],
+   [
+    "Desserts with Benefits",
+    "/blog/desserts-benefits/",
+    false
+   ],
+   [
+    "",
+    "https://github.com/wagtail/wagtail",
+    false
+   ],
+   [
+    "",
+    "https://twitter.com/wagtailcms",
+    false
+   ],
+   [
+    "",
+    "https://wagtail.org/",
+    false
+   ]
+  ],
+  "meta": "",
+  "status": 200,
+  "text": [
+   "The Wagtail Bakery",
+   "Toggle navigation",
+   "Breads",
+   "Locations",
+   "Blog",
+   "Gallery",
+   "Contact Us",
+   "About",
+   "Search results",
+   "You searched for “a”",
+   "Blog post: Tracking Wild Yeast",
+   "Blog post: Bread and Circuses",
+   "Blog post: The Great Icelandic Baking Show",
+   "Blog post: The Greatest Thing Since Sliced Bread",
+   "Blog post: Desserts with Benefits",
+   "Copyright The Wagtail Bakery, 2019. All rights reserved.",
+   "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+  ],
+  "title": "Wagtail demo bakery"
+ },
+ "T-SEARCH-005-EDGE-001|/search/?q=a&page=2": {
+  "links": [
+   [
+    "The Wagtail Bakery",
+    "/",
+    false
+   ],
+   [
+    "",
+    "#",
+    false
+   ],
+   [
+    "Breads",
+    "/breads/",
+    false
+   ],
+   [
+    "Locations",
+    "/locations/",
+    false
+   ],
+   [
+    "Blog",
+    "/blog/",
+    false
+   ],
+   [
+    "Gallery",
+    "/gallery/",
+    false
+   ],
+   [
+    "Contact Us",
+    "/contact-us/",
+    false
+   ],
+   [
+    "About",
+    "/about/",
+    false
+   ],
+   [
+    "Tracking Wild Yeast",
+    "/blog/wild-yeast/",
+    false
+   ],
+   [
+    "Bread and Circuses",
+    "/blog/bread-circuses/",
+    false
+   ],
+   [
+    "The Great Icelandic Baking Show",
+    "/blog/icelandic-baking/",
+    false
+   ],
+   [
+    "The Greatest Thing Since Sliced Bread",
+    "/blog/sliced-bread/",
+    false
+   ],
+   [
+    "Desserts with Benefits",
+    "/blog/desserts-benefits/",
+    false
+   ],
+   [
+    "",
+    "https://github.com/wagtail/wagtail",
+    false
+   ],
+   [
+    "",
+    "https://twitter.com/wagtailcms",
+    false
+   ],
+   [
+    "",
+    "https://wagtail.org/",
+    false
+   ]
+  ],
+  "meta": "",
+  "status": 200,
+  "text": [
+   "The Wagtail Bakery",
+   "Toggle navigation",
+   "Breads",
+   "Locations",
+   "Blog",
+   "Gallery",
+   "Contact Us",
+   "About",
+   "Search results",
+   "You searched for “a”",
+   "Blog post: Tracking Wild Yeast",
+   "Blog post: Bread and Circuses",
+   "Blog post: The Great Icelandic Baking Show",
+   "Blog post: The Greatest Thing Since Sliced Bread",
+   "Blog post: Desserts with Benefits",
+   "Copyright The Wagtail Bakery, 2019. All rights reserved.",
+   "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+  ],
+  "title": "Wagtail demo bakery"
+ },
+ "T-SEARCH-005-EDGE-001|/search/?q=a&page=3": {
+  "links": [
+   [
+    "The Wagtail Bakery",
+    "/",
+    false
+   ],
+   [
+    "",
+    "#",
+    false
+   ],
+   [
+    "Breads",
+    "/breads/",
+    false
+   ],
+   [
+    "Locations",
+    "/locations/",
+    false
+   ],
+   [
+    "Blog",
+    "/blog/",
+    false
+   ],
+   [
+    "Gallery",
+    "/gallery/",
+    false
+   ],
+   [
+    "Contact Us",
+    "/contact-us/",
+    false
+   ],
+   [
+    "About",
+    "/about/",
+    false
+   ],
+   [
+    "Tracking Wild Yeast",
+    "/blog/wild-yeast/",
+    false
+   ],
+   [
+    "Bread and Circuses",
+    "/blog/bread-circuses/",
+    false
+   ],
+   [
+    "The Great Icelandic Baking Show",
+    "/blog/icelandic-baking/",
+    false
+   ],
+   [
+    "The Greatest Thing Since Sliced Bread",
+    "/blog/sliced-bread/",
+    false
+   ],
+   [
+    "Desserts with Benefits",
+    "/blog/desserts-benefits/",
+    false
+   ],
+   [
+    "",
+    "https://github.com/wagtail/wagtail",
+    false
+   ],
+   [
+    "",
+    "https://twitter.com/wagtailcms",
+    false
+   ],
+   [
+    "",
+    "https://wagtail.org/",
+    false
+   ]
+  ],
+  "meta": "",
+  "status": 200,
+  "text": [
+   "The Wagtail Bakery",
+   "Toggle navigation",
+   "Breads",
+   "Locations",
+   "Blog",
+   "Gallery",
+   "Contact Us",
+   "About",
+   "Search results",
+   "You searched for “a”",
+   "Blog post: Tracking Wild Yeast",
+   "Blog post: Bread and Circuses",
+   "Blog post: The Great Icelandic Baking Show",
+   "Blog post: The Greatest Thing Since Sliced Bread",
+   "Blog post: Desserts with Benefits",
+   "Copyright The Wagtail Bakery, 2019. All rights reserved.",
+   "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+  ],
+  "title": "Wagtail demo bakery"
+ },
+ "T-SEARCH-005-EDGE-001|/search/?q=a&page=99": {
+  "links": [
+   [
+    "The Wagtail Bakery",
+    "/",
+    false
+   ],
+   [
+    "",
+    "#",
+    false
+   ],
+   [
+    "Breads",
+    "/breads/",
+    false
+   ],
+   [
+    "Locations",
+    "/locations/",
+    false
+   ],
+   [
+    "Blog",
+    "/blog/",
+    false
+   ],
+   [
+    "Gallery",
+    "/gallery/",
+    false
+   ],
+   [
+    "Contact Us",
+    "/contact-us/",
+    false
+   ],
+   [
+    "About",
+    "/about/",
+    false
+   ],
+   [
+    "Tracking Wild Yeast",
+    "/blog/wild-yeast/",
+    false
+   ],
+   [
+    "Bread and Circuses",
+    "/blog/bread-circuses/",
+    false
+   ],
+   [
+    "The Great Icelandic Baking Show",
+    "/blog/icelandic-baking/",
+    false
+   ],
+   [
+    "The Greatest Thing Since Sliced Bread",
+    "/blog/sliced-bread/",
+    false
+   ],
+   [
+    "Desserts with Benefits",
+    "/blog/desserts-benefits/",
+    false
+   ],
+   [
+    "",
+    "https://github.com/wagtail/wagtail",
+    false
+   ],
+   [
+    "",
+    "https://twitter.com/wagtailcms",
+    false
+   ],
+   [
+    "",
+    "https://wagtail.org/",
+    false
+   ]
+  ],
+  "meta": "",
+  "status": 200,
+  "text": [
+   "The Wagtail Bakery",
+   "Toggle navigation",
+   "Breads",
+   "Locations",
+   "Blog",
+   "Gallery",
+   "Contact Us",
+   "About",
+   "Search results",
+   "You searched for “a”",
+   "Blog post: Tracking Wild Yeast",
+   "Blog post: Bread and Circuses",
+   "Blog post: The Great Icelandic Baking Show",
+   "Blog post: The Greatest Thing Since Sliced Bread",
+   "Blog post: Desserts with Benefits",
+   "Copyright The Wagtail Bakery, 2019. All rights reserved.",
+   "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+  ],
+  "title": "Wagtail demo bakery"
+ },
+ "T-SEARCH-005-EDGE-001|/search/?q=a&page=abc": {
+  "links": [
+   [
+    "The Wagtail Bakery",
+    "/",
+    false
+   ],
+   [
+    "",
+    "#",
+    false
+   ],
+   [
+    "Breads",
+    "/breads/",
+    false
+   ],
+   [
+    "Locations",
+    "/locations/",
+    false
+   ],
+   [
+    "Blog",
+    "/blog/",
+    false
+   ],
+   [
+    "Gallery",
+    "/gallery/",
+    false
+   ],
+   [
+    "Contact Us",
+    "/contact-us/",
+    false
+   ],
+   [
+    "About",
+    "/about/",
+    false
+   ],
+   [
+    "Tracking Wild Yeast",
+    "/blog/wild-yeast/",
+    false
+   ],
+   [
+    "Bread and Circuses",
+    "/blog/bread-circuses/",
+    false
+   ],
+   [
+    "The Great Icelandic Baking Show",
+    "/blog/icelandic-baking/",
+    false
+   ],
+   [
+    "The Greatest Thing Since Sliced Bread",
+    "/blog/sliced-bread/",
+    false
+   ],
+   [
+    "Desserts with Benefits",
+    "/blog/desserts-benefits/",
+    false
+   ],
+   [
+    "",
+    "https://github.com/wagtail/wagtail",
+    false
+   ],
+   [
+    "",
+    "https://twitter.com/wagtailcms",
+    false
+   ],
+   [
+    "",
+    "https://wagtail.org/",
+    false
+   ]
+  ],
+  "meta": "",
+  "status": 200,
+  "text": [
+   "The Wagtail Bakery",
+   "Toggle navigation",
+   "Breads",
+   "Locations",
+   "Blog",
+   "Gallery",
+   "Contact Us",
+   "About",
+   "Search results",
+   "You searched for “a”",
+   "Blog post: Tracking Wild Yeast",
+   "Blog post: Bread and Circuses",
+   "Blog post: The Great Icelandic Baking Show",
+   "Blog post: The Greatest Thing Since Sliced Bread",
+   "Blog post: Desserts with Benefits",
+   "Copyright The Wagtail Bakery, 2019. All rights reserved.",
+   "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+  ],
+  "title": "Wagtail demo bakery"
+ },
+ "T-SEARCH-006-STATE-001|action:search_history": {
+  "after": {
+   "bread": 3,
+   "chocolate": 2,
+   "circus": 1,
+   "london": 1,
+   "zzzz-nothing": 1
+  },
+  "before": {
+   "chocolate": 2,
+   "circus": 1,
+   "london": 1
+  }
+ }
+}

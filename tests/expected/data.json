@@ -1,0 +1,615 @@
+{
+ "T-DATA-001-FUNC-001|action:data_counts": {
+  "blog_pages": 6,
+  "bread_pages": 11,
+  "bread_types": 18,
+  "collections": {
+   "Bakeries": 11,
+   "BreadPage Images": 13,
+   "Other": 7,
+   "Root": 6
+  },
+  "countries": 25,
+  "documents": 0,
+  "footer_text": 1,
+  "form_submissions": 1,
+  "images": 37,
+  "ingredients": 5,
+  "location_pages": 6,
+  "page_list": [
+   [
+    "/",
+    "Root",
+    "page",
+    true
+   ],
+   [
+    "/home/",
+    "Welcome to the Wagtail Bakery!",
+    "homepage",
+    true
+   ],
+   [
+    "/home/breads/",
+    "Breads",
+    "breadsindexpage",
+    true
+   ],
+   [
+    "/home/breads/anadama-bread/",
+    "Anadama",
+    "breadpage",
+    true
+   ],
+   [
+    "/home/breads/anpan/",
+    "Anpan",
+    "breadpage",
+    true
+   ],
+   [
+    "/home/breads/appam-hoppers/",
+    "Appam",
+    "breadpage",
+    true
+   ],
+   [
+    "/home/breads/arepa/",
+    "Arepa",
+    "breadpage",
+    true
+   ],
+   [
+    "/home/breads/bagel/",
+    "Bagel",
+    "breadpage",
+    true
+   ],
+   [
+    "/home/breads/baguette-french-stick-french-bread/",
+    "Baguette",
+    "breadpage",
+    true
+   ],
+   [
+    "/home/breads/bammy/",
+    "Bammy",
+    "breadpage",
+    true
+   ],
+   [
+    "/home/breads/bazin/",
+    "Bazin",
+    "breadpage",
+    true
+   ],
+   [
+    "/home/breads/bhakri/",
+    "Bhakri",
+    "breadpage",
+    true
+   ],
+   [
+    "/home/breads/black-bread/",
+    "Black bread",
+    "breadpage",
+    true
+   ],
+   [
+    "/home/breads/bolani/",
+    "Bolani",
+    "breadpage",
+    true
+   ],
+   [
+    "/home/locations/",
+    "Locations",
+    "locationsindexpage",
+    true
+   ],
+   [
+    "/home/locations/new-york/",
+    "Hof",
+    "locationpage",
+    true
+   ],
+   [
+    "/home/locations/reykjavik/",
+    "Reykjavik",
+    "locationpage",
+    true
+   ],
+   [
+    "/home/locations/london/",
+    "Vik",
+    "locationpage",
+    true
+   ],
+   [
+    "/home/locations/wellington/",
+    "Selfoss",
+    "locationpage",
+    true
+   ],
+   [
+    "/home/locations/hofn/",
+    "Höfn",
+    "locationpage",
+    true
+   ],
+   [
+    "/home/locations/akranes/",
+    "Akranes",
+    "locationpage",
+    true
+   ],
+   [
+    "/home/blog/",
+    "Blog",
+    "blogindexpage",
+    true
+   ],
+   [
+    "/home/blog/wild-yeast/",
+    "Tracking Wild Yeast",
+    "blogpage",
+    true
+   ],
+   [
+    "/home/blog/bread-circuses/",
+    "Bread and Circuses",
+    "blogpage",
+    true
+   ],
+   [
+    "/home/blog/icelandic-baking/",
+    "The Great Icelandic Baking Show",
+    "blogpage",
+    true
+   ],
+   [
+    "/home/blog/joy-baking-soda/",
+    "The Joy of (Baking) Soda",
+    "blogpage",
+    true
+   ],
+   [
+    "/home/blog/sliced-bread/",
+    "The Greatest Thing Since Sliced Bread",
+    "blogpage",
+    true
+   ],
+   [
+    "/home/blog/desserts-benefits/",
+    "Desserts with Benefits",
+    "blogpage",
+    true
+   ],
+   [
+    "/home/gallery/",
+    "Gallery",
+    "gallerypage",
+    true
+   ],
+   [
+    "/home/contact-us/",
+    "Contact Us",
+    "formpage",
+    true
+   ],
+   [
+    "/home/about/",
+    "About",
+    "standardpage",
+    true
+   ]
+  ],
+  "pages": 31,
+  "pages_live": 31,
+  "people": 4,
+  "search_queries": 3,
+  "sites": [
+   [
+    "127.0.0.1",
+    8000,
+    true,
+    60
+   ]
+  ],
+  "tags": 13
+ },
+ "T-DATA-004-FUNC-001|action:reading_data": {
+  "blogs": [
+   [
+    "bread-circuses",
+    "2019-02-14",
+    [
+     "fire",
+     "yeast"
+    ],
+    [
+     "Olivia Ava"
+    ]
+   ],
+   [
+    "desserts-benefits",
+    "2019-02-24",
+    [
+     "dessert"
+    ],
+    [
+     "Olivia Ava"
+    ]
+   ],
+   [
+    "icelandic-baking",
+    "2019-03-21",
+    [
+     "fermentation",
+     "grain"
+    ],
+    [
+     "Lightnin' Hopkins"
+    ]
+   ],
+   [
+    "joy-baking-soda",
+    "2019-02-08",
+    [
+     "grain",
+     "soda",
+     "yeast"
+    ],
+    [
+     "Lightnin' Hopkins",
+     "Roberta Johnson"
+    ]
+   ],
+   [
+    "sliced-bread",
+    "2019-02-02",
+    [
+     "baking",
+     "sandwich"
+    ],
+    [
+     "Lightnin' Hopkins",
+     "Roberta Johnson"
+    ]
+   ],
+   [
+    "wild-yeast",
+    "2019-01-12",
+    [
+     "fermentation",
+     "yeast"
+    ],
+    [
+     "Roberta Johnson"
+    ]
+   ]
+  ],
+  "breads": [
+   [
+    "anadama-bread",
+    "United States (New England)",
+    "Yeast bread",
+    []
+   ],
+   [
+    "anpan",
+    "Japan",
+    "Sweet bun",
+    []
+   ],
+   [
+    "appam-hoppers",
+    "India (Kerala)\nSri Lanka",
+    "Varies widely",
+    []
+   ],
+   [
+    "arepa",
+    "South America (Northern)",
+    "Cornbread",
+    []
+   ],
+   [
+    "bagel",
+    "Polish/Ashkenazi Jewish",
+    "Yeast bread",
+    []
+   ],
+   [
+    "baguette-french-stick-french-bread",
+    "France",
+    "Yeast bread",
+    []
+   ],
+   [
+    "bammy",
+    "Jamaica",
+    "Flatbread",
+    []
+   ],
+   [
+    "bazin",
+    "Libya",
+    "Unleavened bread",
+    []
+   ],
+   [
+    "bhakri",
+    "India\nPakistan",
+    "Unleavened Flatbread",
+    []
+   ],
+   [
+    "black-bread",
+    "Scandinavia",
+    "Rye bread",
+    []
+   ],
+   [
+    "bolani",
+    "Afghanistan",
+    "Flatbread",
+    []
+   ]
+  ],
+  "locations": [
+   [
+    "akranes",
+    "Skagabraut 43,\r\n300 Akranes,\r\nIceland",
+    "64.3214253,-22.0674947",
+    [
+     [
+      "MON",
+      "09:00:00",
+      "18:00:00"
+     ],
+     [
+      "TUES",
+      "09:00:00",
+      "20:00:00"
+     ],
+     [
+      "WED",
+      "06:00:00",
+      "18:00:00"
+     ],
+     [
+      "THUR",
+      "09:00:00",
+      "22:00:00"
+     ],
+     [
+      "FRI",
+      "09:00:00",
+      "18:00:00"
+     ],
+     [
+      "SAT",
+      "09:00:00",
+      "13:00:00"
+     ],
+     [
+      "SUN",
+      "None",
+      "None"
+     ]
+    ]
+   ],
+   [
+    "hofn",
+    "Hafnarbraut,\r\n780 Höfn í Hornafirði,\r\nIceland",
+    "64.2518583,-15.2037097",
+    [
+     [
+      "MON",
+      "09:00:00",
+      "18:00:00"
+     ],
+     [
+      "TUES",
+      "09:00:00",
+      "20:00:00"
+     ],
+     [
+      "WED",
+      "06:00:00",
+      "18:00:00"
+     ],
+     [
+      "THUR",
+      "09:00:00",
+      "22:00:00"
+     ],
+     [
+      "FRI",
+      "09:00:00",
+      "18:00:00"
+     ],
+     [
+      "SAT",
+      "09:00:00",
+      "13:00:00"
+     ],
+     [
+      "SUN",
+      "None",
+      "None"
+     ]
+    ]
+   ],
+   [
+    "london",
+    "Klettsvegi 1,\r\n870 Vík,\r\nIceland",
+    "63.419061,-19.0064982",
+    [
+     [
+      "MON",
+      "06:00:00",
+      "20:00:00"
+     ],
+     [
+      "TUES",
+      "05:00:00",
+      "21:00:00"
+     ],
+     [
+      "WED",
+      "08:00:00",
+      "18:00:00"
+     ],
+     [
+      "THUR",
+      "07:00:00",
+      "19:00:00"
+     ],
+     [
+      "FRI",
+      "None",
+      "None"
+     ],
+     [
+      "SAT",
+      "07:00:00",
+      "19:00:00"
+     ],
+     [
+      "SUN",
+      "09:00:00",
+      "12:00:00"
+     ]
+    ]
+   ],
+   [
+    "new-york",
+    "Hof 2,\r\nLækjarhús,\r\n785 Öræfi,\r\nIceland",
+    "63.9095213,-16.7093877",
+    [
+     [
+      "MON",
+      "08:00:00",
+      "18:00:00"
+     ],
+     [
+      "TUES",
+      "08:00:00",
+      "20:00:00"
+     ],
+     [
+      "WED",
+      "08:00:00",
+      "20:00:00"
+     ],
+     [
+      "THUR",
+      "08:00:00",
+      "17:00:00"
+     ],
+     [
+      "FRI",
+      "08:00:00",
+      "17:00:00"
+     ],
+     [
+      "SAT",
+      "None",
+      "None"
+     ],
+     [
+      "SUN",
+      "None",
+      "None"
+     ]
+    ]
+   ],
+   [
+    "reykjavik",
+    "Laugavegur 36,\r\n101 Reykjavík,\r\nIceland",
+    "64.144018, -21.950953",
+    [
+     [
+      "MON",
+      "09:00:00",
+      "18:00:00"
+     ],
+     [
+      "TUES",
+      "09:00:00",
+      "20:00:00"
+     ],
+     [
+      "WED",
+      "06:00:00",
+      "18:00:00"
+     ],
+     [
+      "THUR",
+      "09:00:00",
+      "22:00:00"
+     ],
+     [
+      "FRI",
+      "09:00:00",
+      "18:00:00"
+     ],
+     [
+      "SAT",
+      "09:00:00",
+      "13:00:00"
+     ],
+     [
+      "SUN",
+      "None",
+      "None"
+     ]
+    ]
+   ],
+   [
+    "wellington",
+    "Eyravegur,\r\n800 Selfoss,\r\nIceland",
+    "63.9375899, -21.0419085",
+    [
+     [
+      "MON",
+      "08:00:00",
+      "18:00:00"
+     ],
+     [
+      "TUES",
+      "None",
+      "None"
+     ],
+     [
+      "WED",
+      "09:00:00",
+      "18:00:00"
+     ],
+     [
+      "THUR",
+      "09:00:00",
+      "18:00:00"
+     ],
+     [
+      "FRI",
+      "09:00:00",
+      "18:00:00"
+     ],
+     [
+      "SAT",
+      "07:00:00",
+      "13:00:00"
+     ],
+     [
+      "SUN",
+      "None",
+      "None"
+     ]
+    ]
+   ]
+  ]
+ }
+}
